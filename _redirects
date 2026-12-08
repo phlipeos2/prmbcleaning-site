@@ -2,3 +2,6 @@
 /privacy-policy/      /privacy-policy  301
 /services.html        /services/       301
 /about/                /#about          301
+/restaurant-cleaning-utah   /services/commercial-cleaning  301
+/restaurant-cleaning-utah/  /services/commercial-cleaning  301
+/restaurant-cleaning-utah/* /services/commercial-cleaning  301
