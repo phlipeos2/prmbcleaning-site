@@ -260,8 +260,8 @@ const html = (body, status = 200) => new Response(body, { status, headers: HEADE
 
 export async function onRequestGet({ request, env, params }) {
   const user = await verifyUser(request, env);
-  if (!user) {
-    return html('<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Acesso restrito</title><p style="font:16px system-ui;padding:40px">Acesso restrito. Entre com o e-mail autorizado.</p>', 403);
+  if (!user.email) {
+    return html(`<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Acesso restrito</title><div style="font:16px system-ui;padding:40px"><p>Acesso restrito. Entre com o e-mail autorizado.</p><p style="color:#667;font-size:13px">Motivo: ${esc(user.deny)}</p></div>`, 403);
   }
   if (!env.DB) return html('Banco não conectado (binding DB).', 500);
   const seg = Array.isArray(params.path) ? params.path : params.path ? [params.path] : [];
