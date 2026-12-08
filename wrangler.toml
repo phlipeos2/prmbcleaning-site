@@ -1,0 +1,11 @@
+# Cloudflare Pages: liga o banco D1 do CRM (prmbcleaning.com/crm). O site continua estatico, sem build.
+# Login: Cloudflare Access. Os valores do Access e os e-mails autorizados ficam como SEGREDOS
+# (wrangler pages secret put ...), nunca neste arquivo, porque a raiz do repositorio e publicada.
+name = "prmbcleaning-site"
+pages_build_output_dir = "."
+compatibility_date = "2026-06-05"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "prmb-crm"
+database_id = "252f1abe-23bc-4d9c-b8f2-f9db2f4768b3"

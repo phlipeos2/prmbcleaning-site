@@ -5,3 +5,4 @@
 /restaurant-cleaning-utah   /services/commercial-cleaning  301
 /restaurant-cleaning-utah/  /services/commercial-cleaning  301
 /restaurant-cleaning-utah/* /services/commercial-cleaning  301
+/wrangler.toml         /                       301

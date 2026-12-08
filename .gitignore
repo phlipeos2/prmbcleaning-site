@@ -9,3 +9,7 @@ node_modules/
 playwright-report/
 test-results/
 npm-debug.log*
+
+# CRM local (wrangler pages dev)
+.dev.vars
+.wrangler/
