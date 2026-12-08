@@ -9,6 +9,7 @@ const routes = [
   '/services/move-in-move-out-cleaning',
   '/services/post-construction-cleaning',
   '/services/airbnb-vacation-rental-cleaning',
+  '/services/apartment-turnover-cleaning',
   '/service-areas'
 ];
 

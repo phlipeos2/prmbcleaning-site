@@ -68,3 +68,9 @@ Antes de publicar ou manter uma alegação sensível, preencher:
 - Responsável PRMB que verificou: proprietário (Phelipe).
 - Canais autorizados: site (`/services/airbnb-vacation-rental-cleaning`), GBP (serviço), llms.txt.
 - Restrições: sem promessa de horário garantido, preço, lavanderia ou reposição incluídos; mesmo dia só "quando a janela e o tamanho permitem"; áreas apenas as já listadas (Salt Lake City, Park City, Provo, Ogden).
+
+## Registro de 07/12/2026 — turnover de apartamento para administradoras
+
+- Alegação: "Since August 2026 we have completed more than 70 apartment turnovers for a Utah property management company", com limpeza completa e retoque (touch-up), pedido por SMS e uma invoice por unidade.
+- Fonte da evidência: planilha de conciliação da PRMB (73 invoices em 13/11/2026, das quais 1 de escritório; PDFs na pasta SANDSTONE do proprietário).
+- Restrições: nunca nomear o cliente; sem preço por hora publicado até decisão do proprietário.
