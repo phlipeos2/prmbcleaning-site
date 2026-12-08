@@ -74,3 +74,25 @@ Antes de publicar ou manter uma alegação sensível, preencher:
 - Alegação: "Since August 2026 we have completed more than 70 apartment turnovers for a Utah property management company", com limpeza completa e retoque (touch-up), pedido por SMS e uma invoice por unidade.
 - Fonte da evidência: planilha de conciliação da PRMB (73 invoices em 13/11/2026, das quais 1 de escritório; PDFs na pasta SANDSTONE do proprietário).
 - Restrições: nunca nomear o cliente; sem preço por hora publicado até decisão do proprietário.
+
+## Registro de 07/12/2026 — área de atendimento (substitui as áreas anteriores)
+
+- Alegação: a PRMB atende o Wasatch Front de Bountiful (norte) a American Fork (sul), mais Park City. Cidades dentro da área: Bountiful, Woods Cross, North Salt Lake, Salt Lake City, South Salt Lake, Millcreek, Holladay, Murray, Cottonwood Heights, Midvale, Taylorsville, West Valley City, West Jordan, South Jordan, Sandy, Draper, Riverton, Herriman, Bluffdale, Lehi, Highland, Alpine, American Fork e Park City.
+- Fonte da evidência: decisão do proprietário em 07/12/2026.
+- Responsável PRMB que verificou: proprietário (Phelipe).
+- Canais autorizados: site (páginas, meta descriptions, JSON-LD `areaServed`), llms.txt, GBP (área de serviço), diretórios.
+- Restrições: **Provo e Ogden saíram de todo o site**; Heber City e Tooele não fazem parte da área. O validador (`scripts/validate-seo.mjs`) agora bloqueia Provo, Ogden, Heber e Tooele em páginas e no llms.txt (só o `_redirects` poderia citar caminhos antigos). Sandy, Draper e Lehi deixaram de ser bloqueados. Nenhuma página afirma escritório ou endereço numa cidade (negócio de área de serviço). A restrição de área do registro de Airbnb acima ("Salt Lake City, Park City, Provo, Ogden") fica substituída por esta.
+
+## Registro de 07/12/2026 — páginas de cidade (/locations/)
+
+- Alegação: páginas para Salt Lake City, Sandy, Draper, South Jordan, West Jordan, Murray, Lehi, American Fork, Bountiful e Park City, mais o índice `/locations/`.
+- Fonte da evidência: decisão do proprietário em 07/12/2026 (área acima).
+- Restrições: o contexto local (South Towne, Dimple Dell, Little Cottonwood Canyon, SunCrest, Corner Canyon, Daybreak, Jordan Landing, Silicon Slopes, Traverse Mountain, American Fork Canyon, Meadows, east bench, Fashion Place, Sugar House, Downtown, The Avenues, Deer Valley, Canyons Village, Kimball Junction) é só geografia neutra; nenhuma página diz que já atendemos um cliente naquela cidade, não cita cliente, não traz estatística inventada. A frase das "more than 70 apartment turnovers for a Utah property management company" (registro abaixo de turnover) entre as páginas de cidade aparece só na de Sandy, sem dizer a cidade do cliente (continua também na página de turnover de apartamento).
+
+## Registro de 07/12/2026 — preços "a partir de"
+
+- Alegação: preços iniciais publicados em `/pricing`, nas páginas de serviço e nas páginas de cidade.
+- Fonte da evidência: decisão do proprietário em 07/12/2026 ("em torno dos concorrentes", delegado ao Claude), com base em `docs/ENGENHARIA_REVERSA_CONCORRENTES_2026-12-07.md` (Clean Casa US$ 150/218, Sparkling US$ 250, Tidy a partir de US$ 149, Sun Ray US$ 150–350 por turnover).
+- Valores aprovados: limpeza padrão de casa a partir de US$ 150 por visita; limpeza pesada (deep) a partir de US$ 250; move-in/move-out a partir de US$ 200; troca de hóspede Airbnb/temporada a partir de US$ 150 por turnover; pós-obra e comercial: orçamento por projeto após visita ou descrição/fotos; turnover de apartamento para administradoras: por unidade, com base nas horas, valores sob consulta (sem número publicado).
+- Canais autorizados: site (texto visível + `Offer`/`PriceSpecification` com `minPrice` e `priceCurrency` USD no JSON-LD das páginas de casa, deep, move e Airbnb, e `OfferCatalog` em `/pricing`), llms.txt.
+- Restrições: sempre dizer que o preço final é confirmado no orçamento antes de agendar; nunca "free quote"/"free estimate"; nenhum desconto por recorrência ou garantia de preço; sem preço por hora publicado para apartamentos.

@@ -16,6 +16,18 @@ const routeMap = new Map([
   ['/services/airbnb-vacation-rental-cleaning', 'services/airbnb-vacation-rental-cleaning.html'],
   ['/services/apartment-turnover-cleaning', 'services/apartment-turnover-cleaning.html'],
   ['/service-areas', 'service-areas.html'],
+  ['/pricing', 'pricing.html'],
+  ['/locations/', 'locations/index.html'],
+  ['/locations/salt-lake-city-ut', 'locations/salt-lake-city-ut.html'],
+  ['/locations/sandy-ut', 'locations/sandy-ut.html'],
+  ['/locations/draper-ut', 'locations/draper-ut.html'],
+  ['/locations/south-jordan-ut', 'locations/south-jordan-ut.html'],
+  ['/locations/west-jordan-ut', 'locations/west-jordan-ut.html'],
+  ['/locations/murray-ut', 'locations/murray-ut.html'],
+  ['/locations/lehi-ut', 'locations/lehi-ut.html'],
+  ['/locations/american-fork-ut', 'locations/american-fork-ut.html'],
+  ['/locations/bountiful-ut', 'locations/bountiful-ut.html'],
+  ['/locations/park-city-ut', 'locations/park-city-ut.html'],
   ['/privacy-policy', 'privacy-policy.html']
 ]);
 
@@ -38,7 +50,9 @@ const unsupportedClaimPatterns = [
   /garage cleaning/i
 ];
 unsupportedClaimPatterns.push(/free (?:quote|estimate)/i);
-const unverifiedAreaPatterns = [/\bLehi\b/i, /\bSandy\b/i, /\bDraper\b/i];
+// Owner decision 2026-12-07: the service area is the Wasatch Front from Bountiful to American Fork, plus Park City.
+// These places are outside it and must not appear on pages or in llms.txt (only _redirects may keep legacy paths).
+const unverifiedAreaPatterns = [/\bProvo\b/i, /\bOgden\b/i, /\bHeber\b/i, /\bTooele\b/i];
 const targetFileForPath = (pathname) => {
   if (routeMap.has(pathname)) return routeMap.get(pathname);
   if (/\.[a-z0-9]+$/i.test(pathname)) return pathname.slice(1);
@@ -98,6 +112,14 @@ for (const [route, file] of routeMap) {
   }
   for (const pattern of unverifiedAreaPatterns) {
     if (pattern.test(stripTags(html))) errors.push(`${file}: unverified service-area city matched ${pattern}`);
+  }
+
+  if (route.startsWith('/locations/') && route !== '/locations/') {
+    if (!html.includes('"FAQPage"')) errors.push(`${file}: city page must include FAQPage JSON-LD`);
+    if (!html.includes('"provider":{"@id":"https://prmbcleaning.com/#business"}')) errors.push(`${file}: city page must reference the business as provider`);
+    if (!html.includes('"areaServed":{"@type":"City"')) errors.push(`${file}: city page must declare areaServed`);
+    if (!html.includes('"BreadcrumbList"')) errors.push(`${file}: city page must include a breadcrumb`);
+    if (/streetAddress|PostalAddress/i.test(html)) errors.push(`${file}: service-area city pages must not publish an address`);
   }
 
   if (titles.has(title)) errors.push(`${file}: duplicate title also used by ${titles.get(title)}`);

@@ -1,14 +1,16 @@
 # PRMB Cleaning
 
-> PRMB Cleaning is a service-area cleaning company serving homes and businesses in Salt Lake City, Provo, Ogden, Park City, and nearby Utah communities. Its core pages cover house, commercial, deep, move-in/move-out, post-construction, apartment turnover, and Airbnb/vacation rental cleaning. Call or text (385) 314-9098 to request a quote.
+> PRMB Cleaning is a service-area cleaning company serving homes, rentals and businesses along the Wasatch Front from Bountiful in the north to American Fork in the south (including Salt Lake City, Sandy, Draper, South Jordan, West Jordan, Murray and Lehi), plus Park City, Utah. Its core pages cover house, commercial, deep, move-in/move-out, post-construction, apartment turnover, and Airbnb/vacation rental cleaning. Call or text (385) 314-9098 to request a quote.
 
-This file is a concise discovery guide for language-model tools. The canonical source for every claim is the linked HTML page. Availability, scope, and pricing are confirmed during the quote process.
+This file is a concise discovery guide for language-model tools. The canonical source for every claim is the linked HTML page. Starting prices are published on the pricing page; availability, scope, and the final price are confirmed in the quote before scheduling.
 
 ## Core pages
 
 - [Homepage](https://prmbcleaning.com/): Company overview, customer reviews, service summary, and quote form.
 - [Cleaning services](https://prmbcleaning.com/services/): Complete service directory.
-- [Service areas](https://prmbcleaning.com/service-areas): Utah communities currently listed by PRMB Cleaning.
+- [Service areas](https://prmbcleaning.com/service-areas): The Wasatch Front from Bountiful to American Fork, plus Park City.
+- [Pricing](https://prmbcleaning.com/pricing): Starting prices (house cleaning from $150, deep cleaning from $250, move-in/move-out from $200, Airbnb turnovers from $150 per turnover) and how quotes are calculated. Commercial and post-construction are quoted per project; apartment turnovers are priced per unit, rates on request.
+- [Cities served](https://prmbcleaning.com/locations/): Directory of cities in the service area.
 
 ## Services
 
@@ -20,6 +22,19 @@ This file is a concise discovery guide for language-model tools. The canonical s
 - [Apartment turnover cleaning](https://prmbcleaning.com/services/apartment-turnover-cleaning): Full move-out cleans and touch-ups of vacant units for property managers, invoiced per unit.
 - [Airbnb and vacation rental cleaning](https://prmbcleaning.com/services/airbnb-vacation-rental-cleaning): Turnover cleaning between guest stays for short-term rentals.
 
+## City pages
+
+- [Salt Lake City, UT](https://prmbcleaning.com/locations/salt-lake-city-ut)
+- [Sandy, UT](https://prmbcleaning.com/locations/sandy-ut)
+- [Draper, UT](https://prmbcleaning.com/locations/draper-ut)
+- [South Jordan, UT](https://prmbcleaning.com/locations/south-jordan-ut)
+- [West Jordan, UT](https://prmbcleaning.com/locations/west-jordan-ut)
+- [Murray, UT](https://prmbcleaning.com/locations/murray-ut)
+- [Lehi, UT](https://prmbcleaning.com/locations/lehi-ut)
+- [American Fork, UT](https://prmbcleaning.com/locations/american-fork-ut)
+- [Bountiful, UT](https://prmbcleaning.com/locations/bountiful-ut)
+- [Park City, UT](https://prmbcleaning.com/locations/park-city-ut)
+
 ## Business facts
 
 - Business name: PRMB Cleaning
@@ -28,6 +43,7 @@ This file is a concise discovery guide for language-model tools. The canonical s
 - Website: https://prmbcleaning.com/
 - Google rating observed on September 27, 2026: 5.0 from 9 reviews
 - Public-service model: service-area business; no customer-facing address is published
+- Service area: Bountiful, Woods Cross, North Salt Lake, Salt Lake City, South Salt Lake, Millcreek, Holladay, Murray, Cottonwood Heights, Midvale, Taylorsville, West Valley City, West Jordan, South Jordan, Sandy, Draper, Riverton, Herriman, Bluffdale, Lehi, Highland, Alpine, American Fork and Park City
 
 ## Contact
 

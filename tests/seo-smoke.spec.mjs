@@ -10,7 +10,19 @@ const routes = [
   '/services/post-construction-cleaning',
   '/services/airbnb-vacation-rental-cleaning',
   '/services/apartment-turnover-cleaning',
-  '/service-areas'
+  '/service-areas',
+  '/pricing',
+  '/locations/',
+  '/locations/salt-lake-city-ut',
+  '/locations/sandy-ut',
+  '/locations/draper-ut',
+  '/locations/south-jordan-ut',
+  '/locations/west-jordan-ut',
+  '/locations/murray-ut',
+  '/locations/lehi-ut',
+  '/locations/american-fork-ut',
+  '/locations/bountiful-ut',
+  '/locations/park-city-ut'
 ];
 
 for (const route of routes) {
