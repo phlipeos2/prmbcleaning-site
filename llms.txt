@@ -1,6 +1,6 @@
 # PRMB Cleaning
 
-> PRMB Cleaning is a service-area cleaning company serving homes and businesses in Salt Lake City, Provo, Ogden, Park City, and nearby Utah communities. Its core pages cover house, commercial, deep, move-in/move-out, and post-construction cleaning. Call or text (385) 314-9098 to request a quote.
+> PRMB Cleaning is a service-area cleaning company serving homes and businesses in Salt Lake City, Provo, Ogden, Park City, and nearby Utah communities. Its core pages cover house, commercial, deep, move-in/move-out, post-construction, and Airbnb/vacation rental cleaning. Call or text (385) 314-9098 to request a quote.
 
 This file is a concise discovery guide for language-model tools. The canonical source for every claim is the linked HTML page. Availability, scope, and pricing are confirmed during the quote process.
 
@@ -17,6 +17,7 @@ This file is a concise discovery guide for language-model tools. The canonical s
 - [Deep cleaning](https://prmbcleaning.com/services/deep-cleaning): Detailed cleaning for built-up grime and hard-to-reach areas.
 - [Move-in and move-out cleaning](https://prmbcleaning.com/services/move-in-move-out-cleaning): Cleaning for property transitions.
 - [Post-construction cleaning](https://prmbcleaning.com/services/post-construction-cleaning): Fine-dust and residue cleaning after building or renovation work.
+- [Airbnb and vacation rental cleaning](https://prmbcleaning.com/services/airbnb-vacation-rental-cleaning): Turnover cleaning between guest stays for short-term rentals.
 
 ## Business facts
 

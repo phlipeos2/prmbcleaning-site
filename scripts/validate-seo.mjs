@@ -13,6 +13,7 @@ const routeMap = new Map([
   ['/services/deep-cleaning', 'services/deep-cleaning.html'],
   ['/services/move-in-move-out-cleaning', 'services/move-in-move-out-cleaning.html'],
   ['/services/post-construction-cleaning', 'services/post-construction-cleaning.html'],
+  ['/services/airbnb-vacation-rental-cleaning', 'services/airbnb-vacation-rental-cleaning.html'],
   ['/service-areas', 'service-areas.html'],
   ['/privacy-policy', 'privacy-policy.html']
 ]);

@@ -60,3 +60,11 @@ Antes de publicar ou manter uma alegação sensível, preencher:
 - Responsável PRMB que verificou:
 - Canais autorizados: site / GBP / diretórios / posts / anúncios:
 - Restrições ou texto exato aprovado:
+
+## Registro de 07/12/2026 — serviço Airbnb / aluguel por temporada
+
+- Alegação: PRMB Cleaning oferece limpeza de troca de hóspedes (Airbnb, VRBO e aluguel por temporada).
+- Fonte da evidência: confirmação do proprietário em 07/12/2026 ("fazemos sempre"); o Instagram da empresa já anunciava "Airbnb cleaning available".
+- Responsável PRMB que verificou: proprietário (Phelipe).
+- Canais autorizados: site (`/services/airbnb-vacation-rental-cleaning`), GBP (serviço), llms.txt.
+- Restrições: sem promessa de horário garantido, preço, lavanderia ou reposição incluídos; mesmo dia só "quando a janela e o tamanho permitem"; áreas apenas as já listadas (Salt Lake City, Park City, Provo, Ogden).
