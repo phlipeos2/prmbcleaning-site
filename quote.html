@@ -32,6 +32,15 @@
     .lp-choices .btn { width: 100%; padding: 10px 12px; font-size: 1rem; gap: 8px; }
     .lp-choices small { display: block; grid-column: 1 / -1; color: var(--muted); font-size: .85rem; text-align: center; }
 
+    .sms-card { margin-top: 18px; padding: 18px 16px; background: #fff; border: 2px solid var(--ink); border-radius: 20px; box-shadow: var(--shadow); max-width: 640px; }
+    .sms-card h2 { font-size: 1.35rem; margin: 0 0 4px; }
+    .sms-card .step { margin: 14px 0 8px; font-weight: 800; font-size: .95rem; }
+    .t-date { width: 100%; min-height: 48px; margin-top: 10px; padding: 8px 12px; border: 2px solid var(--border); border-radius: 12px; font: inherit; font-size: 16px; }
+    .bubble { position: relative; padding: 12px 14px; border-radius: 18px 18px 4px 18px; background: #1f8bff; color: #fff; font-size: 1rem; line-height: 1.45; white-space: pre-wrap; }
+    .bubble .blank { display: inline-block; min-width: 70px; border-bottom: 2px dashed rgba(255,255,255,.85); }
+    .sms-send { width: 100%; min-height: 56px; margin-top: 14px; font-size: 1.1rem; }
+    .sms-note { display: block; margin-top: 8px; color: var(--muted); font-size: .85rem; text-align: center; }
+    .form-link { display: block; margin-top: 12px; text-align: center; font-weight: 700; }
     .lp-form-wrap { padding: 20px 0 40px; background: var(--soft); }
     .lp-card { background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 20px 16px; box-shadow: var(--shadow); max-width: 640px; margin: 0 auto; }
     .lp-card h2 { font-size: 1.45rem; margin-bottom: 4px; }
@@ -93,7 +102,7 @@
   <header class="site-header lp-header">
     <div class="container nav">
       <a class="brand" href="/" data-track="logo" data-loc="header"><img src="/assets/logo.png" alt="" width="36" height="36"><span>PRMB Cleaning</span></a>
-      <a class="btn btn-secondary lp-text-top js-sms" href="#quote" data-track="text_us" data-loc="header">Text us</a>
+      <a class="btn btn-secondary lp-text-top js-sms" href="#textBuilder" data-track="text_us" data-loc="header">Text us</a>
     </div>
   </header>
 
@@ -102,12 +111,38 @@
       <div class="container">
         <span class="eyebrow">House cleaning · Utah</span>
         <h1>A spotless home, without the phone tag</h1>
-        <p class="lead">Tell us about your home in 1 minute. We reply with your quote by text or email. No calls needed.</p>
+        <p class="lead">Tap 3 options and send us a text. The message is already written for you. No calls needed.</p>
         <p class="stars">★★★★★ 5.0 on Google · Owner-operated by Phelipe &amp; Rafaela</p>
-        <div class="lp-choices">
-          <a class="btn btn-primary" href="#quote" data-track="get_quote" data-loc="hero">Get my quote</a>
-          <a class="btn btn-secondary js-sms" href="#quote" data-track="text_us" data-loc="hero">Text us</a>
-          <small class="js-sms-note">Prefer texting? Tap "Text us" and send the message we prepared.</small>
+
+        <div class="sms-card" id="textBuilder" data-section="text_builder">
+          <h2>Text us in 10 seconds</h2>
+          <p class="step">1. What do you need?</p>
+          <div class="chips" data-builder="service">
+            <label><input type="radio" name="t_service" value="house cleaning" checked><span>House cleaning</span></label>
+            <label><input type="radio" name="t_service" value="deep cleaning"><span>Deep cleaning</span></label>
+            <label><input type="radio" name="t_service" value="move-out cleaning"><span>Move-out</span></label>
+            <label><input type="radio" name="t_service" value="Airbnb cleaning"><span>Airbnb / rental</span></label>
+          </div>
+          <p class="step">2. When?</p>
+          <div class="chips" data-builder="when">
+            <label><input type="radio" name="t_when" value="this week"><span>This week</span></label>
+            <label><input type="radio" name="t_when" value="next week"><span>Next week</span></label>
+            <label><input type="radio" name="t_when" value="date"><span>Pick a date</span></label>
+            <label><input type="radio" name="t_when" value="flexible"><span>I'm flexible</span></label>
+          </div>
+          <input type="date" id="t_date" class="t-date" aria-label="Preferred date" hidden>
+          <p class="step">3. Home size</p>
+          <div class="chips" data-builder="size">
+            <label><input type="radio" name="t_size" value="1-2 bedroom"><span>1–2 bed</span></label>
+            <label><input type="radio" name="t_size" value="3 bedroom"><span>3 bed</span></label>
+            <label><input type="radio" name="t_size" value="4 bedroom"><span>4 bed</span></label>
+            <label><input type="radio" name="t_size" value="5+ bedroom"><span>5+ bed</span></label>
+          </div>
+          <p class="step">Your message</p>
+          <div class="bubble" id="smsPreview" aria-live="polite"></div>
+          <a class="btn btn-primary sms-send js-sms" id="smsSend" href="#textBuilder" data-track="send_text" data-loc="text_builder">💬 Send text message</a>
+          <small class="sms-note" id="smsNote">Opens your Messages app with this text ready. Just add your city and tap send.</small>
+          <a class="form-link" href="#quote" data-track="get_quote" data-loc="hero">Prefer a form? Fill it out here →</a>
         </div>
       </div>
     </section>
@@ -242,7 +277,7 @@
   </footer>
 
   <nav class="sticky-bar" id="stickyBar" aria-label="Quick actions">
-    <a class="btn btn-secondary js-sms" href="#quote" data-track="text_us" data-loc="sticky_bar">Text us</a>
+    <a class="btn btn-secondary js-sms" href="#textBuilder" data-track="text_us" data-loc="sticky_bar">Text us</a>
     <a class="btn btn-primary" href="#quote" data-track="get_quote" data-loc="sticky_bar">Get my quote</a>
   </nav>
 
@@ -281,14 +316,54 @@
       }
       track('quote_page_view', { utm_source: utm.source, utm_medium: utm.medium, utm_campaign: utm.campaign, utm_content: utm.content, referrer: referrerHost });
 
-      // Text buttons: open the phone's Messages app with a ready-to-send note. Desktop has no SMS app, so they go to the form.
+      // Text builder: the visitor taps options, the message is written for them, and every "Text" button opens the
+      // phone's Messages app with it. "sms:NUMBER?&body=" works on both iPhone and Android. The city goes last so the
+      // cursor is already where they type it. Desktop has no Messages app: the button copies the text instead.
       const canText = device === 'mobile';
-      const smsBody = "Hi PRMB Cleaning! I'd like a house cleaning quote.\nCity: \nBedrooms: \nBathrooms: \nHow often: ";
-      document.querySelectorAll('.js-sms').forEach((a) => {
-        if (canText) a.href = 'sms:' + SMS_NUMBER + '?&body=' + encodeURIComponent(smsBody);
-        else if (a.dataset.loc === 'hero') a.textContent = 'Text (385) 314-9098';
+      const pick = (n) => (document.querySelector('input[name="' + n + '"]:checked') || {}).value || '';
+      const dateInput = document.getElementById('t_date');
+      const niceDate = (v) => { const [y, m, d] = v.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }); };
+      const builder = () => {
+        const service = pick('t_service') || 'house cleaning';
+        const size = pick('t_size');
+        const rental = service.startsWith('Airbnb') ? 'rental' : 'home';
+        const whenPick = pick('t_when');
+        const when = whenPick === 'date' ? (dateInput.value ? 'on ' + niceDate(dateInput.value) : 'on the date I need') :
+          whenPick === 'flexible' ? 'in the next few weeks? My dates are flexible' :
+          whenPick ? whenPick : 'this week or next';
+        const article = /^[aeiouAEIOU]/.test(service) ? 'an ' : 'a ';
+        const what = 'Hi PRMB Cleaning! I\'d like to book ' + article + service + (size ? ' for my ' + size + ' ' + rental : '') + '.';
+        const ask = whenPick === 'flexible' ? 'Do you have availability ' + when + '.' : 'Do you have availability ' + when + '?';
+        return { text: what + ' ' + ask + '\nMy city/ZIP: ', service, size, when: whenPick || 'not_set' };
+      };
+      const preview = document.getElementById('smsPreview');
+      const sendBtn = document.getElementById('smsSend');
+      const refresh = () => {
+        const m = builder();
+        preview.textContent = m.text;
+        const blank = document.createElement('span'); blank.className = 'blank'; preview.appendChild(blank);
+        const href = 'sms:' + SMS_NUMBER + '?&body=' + encodeURIComponent(m.text);
+        if (canText) document.querySelectorAll('.js-sms').forEach((a) => { a.href = href; });
+        return m;
+      };
+      refresh();
+      if (!canText) {
+        sendBtn.textContent = 'Copy this message';
+        document.getElementById('smsNote').textContent = 'On a computer? Copy it and text it to (385) 314-9098 from your phone, or use the form below.';
+        sendBtn.addEventListener('click', async (e) => {
+          e.preventDefault();
+          try { await navigator.clipboard.writeText(builder().text); sendBtn.textContent = 'Copied! Text it to (385) 314-9098'; }
+          catch (err) { sendBtn.textContent = 'Text (385) 314-9098'; }
+          track('text_message_copied', builder());
+        });
+      }
+      document.getElementById('textBuilder').addEventListener('change', (e) => {
+        const t = e.target;
+        if (t.name === 't_when') { dateInput.hidden = t.value !== 'date'; if (t.value === 'date') dateInput.focus(); }
+        refresh();
+        track('text_builder_choice', { field: t.name ? t.name.replace('t_', '') : 'date', value: t.name ? t.value : 'date_set' });
       });
-      if (!canText) document.querySelector('.js-sms-note').textContent = 'On your phone? Text (385) 314-9098 with your city, bedrooms and bathrooms.';
+      dateInput.addEventListener('input', refresh);
 
       // Every tagged button or link: which one, where on the page.
       document.addEventListener('click', (e) => {
@@ -296,12 +371,15 @@
         if (!el) return;
         const opensSms = (el.getAttribute('href') || '').startsWith('sms:');
         track('cta_click', { cta: el.dataset.track, cta_location: el.dataset.loc || '', opens_sms: opensSms });
-        if (el.dataset.track === 'text_us') track(opensSms ? 'text_us_open_sms' : 'text_us_desktop');
+        if (el.classList.contains('js-sms')) {
+          const m = builder();
+          track(opensSms ? 'text_us_open_sms' : 'text_us_desktop', { from: el.dataset.loc || '', service: m.service, size: m.size || 'not_set', when: m.when });
+        }
       });
 
       // Any other click on the page (reviews, chips, empty space): where people tap without a button.
       document.addEventListener('click', (e) => {
-        if (e.target.closest('[data-track], form')) return;
+        if (e.target.closest('[data-track], form, #textBuilder')) return;
         const sec = e.target.closest('[data-section], header, footer');
         track('page_tap', { area: sec ? (sec.dataset.section || sec.tagName.toLowerCase()) : 'other' });
       });
@@ -309,9 +387,13 @@
       // Sticky bar hides while the form is on screen; sections report the first time they are seen.
       const bar = document.getElementById('stickyBar');
       const seen = new Set();
+      const onScreen = new Set();
       if ('IntersectionObserver' in window) {
         const io = new IntersectionObserver((entries) => entries.forEach((en) => {
-          if (en.target.id === 'quote') bar.classList.toggle('is-hidden', en.isIntersecting);
+          if (en.target.id === 'quote' || en.target.id === 'textBuilder') {
+            if (en.isIntersecting) onScreen.add(en.target.id); else onScreen.delete(en.target.id);
+            bar.classList.toggle('is-hidden', onScreen.size > 0);
+          }
           const name = en.target.dataset.section;
           if (en.isIntersecting && name && !seen.has(name)) { seen.add(name); track('section_view', { section: name }); }
         }), { threshold: 0.08 });
