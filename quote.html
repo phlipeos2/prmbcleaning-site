@@ -388,7 +388,13 @@
         if (el.classList.contains('js-sms')) {
           const m = builder();
           track(opensSms ? 'text_us_open_sms' : 'text_us_desktop', { from: el.dataset.loc || '', service: m.service, size: m.size || 'not_set', when: m.when });
-          if (opensSms && typeof window.oaiq === 'function') window.oaiq('measure', 'custom', { type: 'custom' }, { custom_event_name: 'text_message_opened', event_id: 'sms-' + Date.now() });
+          if (opensSms && typeof window.oaiq === 'function') {
+            // The campaign accepts one conversion event, so a tap that opens the ready text counts as a lead too;
+            // the custom event keeps text taps separable in the Ads Manager event stream (GA4 separates them as well).
+            const sid = 'sms-' + Date.now();
+            window.oaiq('measure', 'custom', { type: 'custom' }, { custom_event_name: 'text_message_opened', event_id: sid });
+            window.oaiq('measure', 'lead_created', { type: 'customer_action' }, { event_id: sid + '-lead' });
+          }
         }
       });
 
