@@ -11,6 +11,20 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <script defer src="/assets/site-events.js"></script>
   <script defer src="/assets/clarity.js"></script>
+  <script>
+    // OpenAI Ads (ChatGPT) conversion pixel. Pixel "PRMB Website Pixel" (Ads Manager > Conversions). Add ?oaidebug=1 to the URL to log it in the console.
+    window.PRMB_OAI_PIXEL_ID = 'KfveuoUYtxQBqwKCXgma6w';
+    if (window.PRMB_OAI_PIXEL_ID && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) {
+      (function (w, d, s, u) {
+        if (w.oaiq) return;
+        var q = function () { q.q.push(arguments); };
+        q.q = []; w.oaiq = q;
+        var js = d.createElement(s); js.async = true; js.src = u;
+        var f = d.getElementsByTagName(s)[0]; f.parentNode.insertBefore(js, f);
+      })(window, document, 'script', 'https://bzrcdn.openai.com/sdk/oaiq.min.js');
+      oaiq('init', { pixelId: window.PRMB_OAI_PIXEL_ID, debug: /[?&]oaidebug=1/.test(location.search) });
+    }
+  </script>
   <meta property="og:type" content="website">
   <meta property="og:title" content="House Cleaning Quote in Utah | PRMB Cleaning">
   <meta property="og:description" content="Tell us about your home and get a quote by text or email.">
@@ -374,6 +388,7 @@
         if (el.classList.contains('js-sms')) {
           const m = builder();
           track(opensSms ? 'text_us_open_sms' : 'text_us_desktop', { from: el.dataset.loc || '', service: m.service, size: m.size || 'not_set', when: m.when });
+          if (opensSms && typeof window.oaiq === 'function') window.oaiq('measure', 'custom', { type: 'custom' }, { custom_event_name: 'text_message_opened', event_id: 'sms-' + Date.now() });
         }
       });
 
@@ -466,6 +481,7 @@
           sent = true;
           if (typeof window.prmbTrackLead === 'function') window.prmbTrackLead('quote_page_form', service);
           track('quote_request_sent', details);
+          if (typeof window.oaiq === 'function') window.oaiq('measure', 'lead_created', { type: 'customer_action' }, { event_id: 'form-' + Date.now() });
           if (typeof window.clarity === 'function') window.clarity('upgrade', 'lead_sent');
           const replyBy = choice('reply_by');
           document.getElementById('successMsg').textContent = replyBy === 'Email' && val('email')
