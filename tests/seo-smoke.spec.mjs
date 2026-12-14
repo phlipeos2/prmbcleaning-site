@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import { runInNewContext } from 'node:vm';
 import { expect, test } from '@playwright/test';
 
 const routes = [
@@ -69,4 +71,25 @@ test('local QA traffic does not initialize the production Clarity project', asyn
   expect(response?.status()).toBe(200);
   expect(await page.evaluate(() => typeof window.clarity)).toBe('undefined');
   expect(clarityRequests).toEqual([]);
+});
+
+
+test('contact analytics excludes SMS message content from link_url', () => {
+  const callbacks = {};
+  const sandbox = {
+    window: {},
+    document: {
+      createElement() { return {}; },
+      head: { appendChild() {} },
+      addEventListener(name, callback) { callbacks[name] = callback; }
+    }
+  };
+  const source = readFileSync(new URL('../assets/site-events.js', import.meta.url), 'utf8');
+  runInNewContext(source, sandbox, { timeout: 1000 });
+  callbacks.DOMContentLoaded();
+  const href = 'sms:+13853149098?&body=PRIVATE_MESSAGE_MARKER';
+  callbacks.click({ target: { closest() { return { getAttribute() { return href; } }; } } });
+  const event = sandbox.window.dataLayer.find((entry) => entry[0] === 'event' && entry[1] === 'click_to_text');
+  expect(event).toBeDefined();
+  expect(event[2].link_url).toBe('sms:+13853149098');
 });

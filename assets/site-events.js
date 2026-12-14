@@ -41,7 +41,7 @@
       if (href.startsWith('tel:')) {
         sendEvent('click_to_call', { link_url: href });
       } else if (href.startsWith('sms:')) {
-        sendEvent('click_to_text', { link_url: href });
+        sendEvent('click_to_text', { link_url: href.split('?')[0] });
       } else if (href.startsWith('mailto:')) {
         sendEvent('click_to_email', { link_url: href.split('?')[0] });
       }
