@@ -96,3 +96,9 @@ Antes de publicar ou manter uma alegação sensível, preencher:
 - Valores aprovados: limpeza padrão de casa a partir de US$ 150 por visita; limpeza pesada (deep) a partir de US$ 250; move-in/move-out a partir de US$ 200; troca de hóspede Airbnb/temporada a partir de US$ 150 por turnover; pós-obra e comercial: orçamento por projeto após visita ou descrição/fotos; turnover de apartamento para administradoras: por unidade, com base nas horas, valores sob consulta (sem número publicado).
 - Canais autorizados: site (texto visível + `Offer`/`PriceSpecification` com `minPrice` e `priceCurrency` USD no JSON-LD das páginas de casa, deep, move e Airbnb, e `OfferCatalog` em `/pricing`), llms.txt.
 - Restrições: sempre dizer que o preço final é confirmado no orçamento antes de agendar; nunca "free quote"/"free estimate"; nenhum desconto por recorrência ou garantia de preço; sem preço por hora publicado para apartamentos.
+
+## Registro de 16/12/2026 — ajuste de títulos e textos pelas buscas do Search Console
+
+- Motivo: buscas com impressões perto da 1ª página (90 dias até 15/12): "vacation rental turnover cleaning" (pos. 20,8), "office cleaning" (9,0), "commercial cleaning services" (12,4), "deep cleaning commercial" (9,6), "post construction cleaning" (21,7), "unit turn cleaning services" (67,7), "property management cleaning services" (89,2).
+- Mudanças: títulos/H1 com "turnover", "office", "Salt Lake City" e "unit turn"; seção Park City/Salt Lake City na página de Airbnb (só geografia neutra já aprovada); lista de cidades com links na página comercial (Taylorsville e Midvale estão na área de 07/12); FAQ de deep clean comercial avulso (= serviço "one-time" já publicado); FAQ "property management companies" na página de turnover.
+- Nenhuma alegação nova: sem cliente, sem estatística, sem promessa de noite/fim de semana, mesmo dia só como característica das reservas.
