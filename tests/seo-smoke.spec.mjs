@@ -24,7 +24,15 @@ const routes = [
   '/locations/lehi-ut',
   '/locations/american-fork-ut',
   '/locations/bountiful-ut',
-  '/locations/park-city-ut'
+  '/locations/park-city-ut',
+  '/locations/taylorsville-ut',
+  '/locations/cottonwood-heights-ut',
+  '/locations/holladay-ut',
+  '/locations/herriman-ut',
+  '/guides/',
+  '/guides/house-cleaning-cost-salt-lake-city',
+  '/guides/move-out-cleaning-checklist-utah',
+  '/guides/airbnb-turnover-checklist-park-city'
 ];
 
 for (const route of routes) {

@@ -28,6 +28,14 @@ const routeMap = new Map([
   ['/locations/american-fork-ut', 'locations/american-fork-ut.html'],
   ['/locations/bountiful-ut', 'locations/bountiful-ut.html'],
   ['/locations/park-city-ut', 'locations/park-city-ut.html'],
+  ['/locations/taylorsville-ut', 'locations/taylorsville-ut.html'],
+  ['/locations/cottonwood-heights-ut', 'locations/cottonwood-heights-ut.html'],
+  ['/locations/holladay-ut', 'locations/holladay-ut.html'],
+  ['/locations/herriman-ut', 'locations/herriman-ut.html'],
+  ['/guides/', 'guides/index.html'],
+  ['/guides/house-cleaning-cost-salt-lake-city', 'guides/house-cleaning-cost-salt-lake-city.html'],
+  ['/guides/move-out-cleaning-checklist-utah', 'guides/move-out-cleaning-checklist-utah.html'],
+  ['/guides/airbnb-turnover-checklist-park-city', 'guides/airbnb-turnover-checklist-park-city.html'],
   ['/privacy-policy', 'privacy-policy.html']
 ]);
 
@@ -120,6 +128,13 @@ for (const [route, file] of routeMap) {
     if (!html.includes('"areaServed":{"@type":"City"')) errors.push(`${file}: city page must declare areaServed`);
     if (!html.includes('"BreadcrumbList"')) errors.push(`${file}: city page must include a breadcrumb`);
     if (/streetAddress|PostalAddress/i.test(html)) errors.push(`${file}: service-area city pages must not publish an address`);
+  }
+
+  if (route.startsWith('/guides/') && route !== '/guides/') {
+    for (const type of ['"Article"', '"FAQPage"', '"BreadcrumbList"']) {
+      if (!html.includes(type)) errors.push(`${file}: guide must include ${type} JSON-LD`);
+    }
+    if (/(?:\$\s?\d+\s*(?:\/|per|an)\s*(?:hr|hour))/i.test(stripTags(html))) errors.push(`${file}: guides must not publish an hourly price`);
   }
 
   if (titles.has(title)) errors.push(`${file}: duplicate title also used by ${titles.get(title)}`);
