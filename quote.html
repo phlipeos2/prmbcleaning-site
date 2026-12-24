@@ -7,8 +7,8 @@
   <title>House Cleaning Quote in Utah | PRMB Cleaning</title>
   <meta name="description" content="Get a house cleaning quote from PRMB Cleaning. Send a quick form or a text. Serving Bountiful to American Fork and Park City, Utah.">
   <meta name="robots" content="noindex, follow">
-  <meta name="theme-color" content="#00e5e6">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <script defer src="/assets/site-events.js"></script>
   <script defer src="/assets/clarity.js"></script>
   <script>
@@ -29,93 +29,88 @@
   <meta property="og:title" content="House Cleaning Quote in Utah | PRMB Cleaning">
   <meta property="og:description" content="Tell us about your home and get a quote by text or email.">
   <meta property="og:image" content="https://prmbcleaning.com/assets/og-image.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/seo-pages.css">
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/host-grotesk-var.woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/prmb.css">
   <style>
-    body { padding-bottom: 84px; }
-    .lp-header .nav { min-height: 60px; padding: 8px 0; align-items: center; }
-    .lp-header .brand span { display: inline !important; }
-    .lp-text-top { min-height: 40px; padding: 6px 16px; font-size: .95rem; }
-
-    .lp-hero { padding: 28px 0 8px; background: linear-gradient(160deg, #fff 0%, var(--soft) 100%); }
-    .lp-hero h1 { margin-top: 10px; font-size: clamp(1.85rem, 7.5vw, 3.4rem); letter-spacing: -.035em; }
-    .lp-hero .lead { margin-top: 12px; font-size: 1.05rem; }
-    .stars { color: var(--deep); font-weight: 800; font-size: .95rem; margin-top: 12px; }
-    .lp-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
-    .lp-choices .btn { width: 100%; padding: 10px 12px; font-size: 1rem; gap: 8px; }
-    .lp-choices small { display: block; grid-column: 1 / -1; color: var(--muted); font-size: .85rem; text-align: center; }
-
-    .sms-card { margin-top: 18px; padding: 18px 16px; background: #fff; border: 2px solid var(--ink); border-radius: 20px; box-shadow: var(--shadow); max-width: 640px; }
-    .sms-card h2 { font-size: 1.35rem; margin: 0 0 4px; }
-    .sms-card .step { margin: 14px 0 8px; font-weight: 800; font-size: .95rem; }
-    .t-date { width: 100%; min-height: 48px; margin-top: 10px; padding: 8px 12px; border: 2px solid var(--border); border-radius: 12px; font: inherit; font-size: 16px; }
-    .bubble { position: relative; padding: 12px 14px; border-radius: 18px 18px 4px 18px; background: #1f8bff; color: #fff; font-size: 1rem; line-height: 1.45; white-space: pre-wrap; }
-    .bubble .blank { display: inline-block; min-width: 70px; border-bottom: 2px dashed rgba(255,255,255,.85); }
-    .sms-send { width: 100%; min-height: 56px; margin-top: 14px; font-size: 1.1rem; }
-    .sms-note { display: block; margin-top: 8px; color: var(--muted); font-size: .85rem; text-align: center; }
-    .form-link { display: block; margin-top: 12px; text-align: center; font-weight: 700; }
-    .lp-form-wrap { padding: 20px 0 40px; background: var(--soft); }
-    .lp-card { background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 20px 16px; box-shadow: var(--shadow); max-width: 640px; margin: 0 auto; }
-    .lp-card h2 { font-size: 1.45rem; margin-bottom: 4px; }
-    .lp-card > p { margin: 0 0 14px; color: var(--muted); font-size: .95rem; }
-    fieldset { border: 0; margin: 0 0 16px; padding: 0; }
-    legend, .lp-label { display: block; font-weight: 700; font-size: .95rem; margin-bottom: 8px; padding: 0; }
-    .opt { color: var(--muted); font-weight: 500; font-size: .85rem; }
+    /* Página dos anúncios. Mesma marcação e mesmos eventos; só o visual muda. */
+    .lp-header .nav { min-height: 64px; }
+    .lp-text-top { min-height: 44px; padding: 8px 18px; font-size: 1rem; }
+    section.lp-hero { padding: 28px 0 40px; }
+    .lp-hero h1 { max-width: 12ch; margin-top: 10px; font-size: clamp(2.375rem, 9.6vw, 4.25rem); }
+    .lp-hero .lead { margin-top: 14px; font-size: 1.125rem; }
+    .stars { display: block; margin-top: 14px; color: var(--ink); font-size: 1rem; font-weight: 500; }
+    .sms-card { max-width: 640px; margin-top: 28px; padding: 40px 20px 24px; background: var(--ink); color: var(--white); border-top-left-radius: 88px; }
+    .sms-card h2 { padding-left: 20px; font-size: 1.75rem; }
+    .sms-card .step { margin: 22px 0 10px; font-weight: 600; }
+    .sms-card .chips span { border-color: #56646b; background: transparent; color: var(--white); }
+    .sms-card .chips input:checked + span { border-color: var(--primary); background: var(--primary); color: var(--ink); }
+    .sms-card .chips input:focus-visible + span { outline-color: var(--white); }
+    .t-date { width: 100%; min-height: 48px; margin-top: 10px; padding: 8px 12px; border: 1.5px solid #56646b; border-radius: var(--r); font: inherit; font-size: 16px; }
+    .bubble { padding: 14px 16px; border-radius: 18px 18px 4px 18px; background: #0b6fdc; color: var(--white); line-height: 1.45; white-space: pre-wrap; }
+    .bubble .blank { display: inline-block; min-width: 70px; border-bottom: 2px dashed rgba(255, 255, 255, .85); }
+    .sms-send { width: 100%; min-height: 58px; margin-top: 16px; font-size: 1.125rem; }
+    .sms-note { display: block; margin-top: 10px; color: var(--on-dark); font-size: .9375rem; text-align: center; }
+    .form-link { display: block; margin-top: 16px; color: var(--white); text-align: center; font-weight: 600; }
+    section.lp-form-wrap { padding: clamp(40px, 7vw, 96px) 0; background: var(--soft); }
+    .lp-card { max-width: 680px; margin: 0 auto; padding: 44px 20px 24px; background: var(--white); border-top-left-radius: 88px; box-shadow: var(--shadow); }
+    .lp-card h2 { padding-left: 20px; font-size: clamp(1.625rem, 4vw, 2.25rem); }
+    .lp-card form > p { margin: 10px 0 24px; color: var(--body); }
+    fieldset { min-width: 0; border: 0; margin: 0 0 22px; padding: 0; }
+    legend, .lp-label { display: block; margin-bottom: 8px; padding: 0; font-weight: 600; }
+    .opt { color: var(--muted); font-weight: 400; font-size: .9375rem; }
     .chips { display: flex; flex-wrap: wrap; gap: 8px; }
     .chips label { position: relative; }
     .chips input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
-    .chips span { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 14px; border: 2px solid var(--border); border-radius: 999px; background: #fff; font-weight: 600; font-size: .95rem; }
-    .chips input:checked + span { border-color: var(--ink); background: var(--primary); }
+    .chips span { display: inline-flex; align-items: center; min-height: 46px; padding: 8px 15px; border: 1.5px solid #8a979c; border-radius: var(--r); background: var(--white); font-weight: 500; transition: background-color .2s var(--ease), border-color .2s var(--ease); }
+    .chips input:checked + span { border-color: var(--ink); background: var(--primary); font-weight: 600; }
     .chips input:focus-visible + span { outline: 3px solid var(--deep); outline-offset: 2px; }
-    .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .field { margin-bottom: 16px; }
-    .field input, .field select, .field textarea { width: 100%; min-height: 48px; padding: 10px 12px; border: 2px solid var(--border); border-radius: 12px; font: inherit; font-size: 16px; color: var(--ink); background: #fff; }
-    .field textarea { min-height: 88px; resize: vertical; }
-    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--deep); }
-    .err { display: none; color: #b42318; font-size: .85rem; margin-top: 4px; }
-    .invalid input { border-color: #b42318; }
+    .row2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .field { margin-bottom: 20px; }
+    .field input, .field select, .field textarea { width: 100%; min-height: 50px; padding: 10px 12px; border: 1.5px solid #8a979c; border-radius: var(--r); font: inherit; font-size: 16px; color: var(--ink); background: var(--white); }
+    .field textarea { min-height: 96px; resize: vertical; }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--deep); box-shadow: 0 0 0 3px var(--primary); }
+    .err { display: none; margin-top: 4px; color: var(--error); font-size: .9375rem; }
+    .invalid input { border-color: var(--error); }
     .invalid .err { display: block; }
     .honeypot { position: absolute; left: -9999px; }
-    .submit { width: 100%; min-height: 54px; font-size: 1.1rem; cursor: pointer; }
-    .submit[disabled] { opacity: .6; cursor: wait; }
-    .fine { margin: 10px 0 0; color: var(--muted); font-size: .8rem; text-align: center; }
-    .success { display: none; text-align: center; padding: 10px 0; }
+    .submit { width: 100%; min-height: 58px; font-size: 1.125rem; }
+    .fine { margin-top: 12px; color: var(--muted); font-size: .875rem; text-align: center; }
+    .success { display: none; padding: 10px 0; }
     .success:focus { outline: none; }
-    .success h2 { margin-bottom: 8px; }
+    .success h2 { margin-bottom: 8px; padding: 0; }
     .success p { color: var(--body); }
-
-    .lp-trust { padding: 36px 0; }
-    .trust-list { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
-    .trust-list li { padding: 12px 14px; border-radius: 14px; background: var(--primary-pale); color: var(--deep); font-weight: 700; }
-    .reviews { display: grid; gap: 12px; margin-top: 22px; }
-    .review { margin: 0; padding: 16px; border: 1px solid var(--border); border-radius: 16px; background: #fff; }
-    .review p { margin: 0; color: var(--body); }
-    .review footer { margin-top: 8px; font-size: .85rem; font-weight: 700; color: var(--deep); }
-    .how { margin-top: 10px; }
-
-    .sticky-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: rgba(255,255,255,.97); border-top: 1px solid var(--border); box-shadow: 0 -6px 20px rgba(16,21,26,.08); transition: transform .2s; }
-    .sticky-bar .btn { min-height: 48px; padding: 8px 10px; }
+    .trust-list { margin: 24px 0 0; padding: 0; list-style: none; }
+    .trust-list li { padding: 12px 0; border-top: 1px solid var(--border); font-weight: 500; }
+    .reviews { display: grid; gap: 28px; margin-top: 48px; }
+    .review { margin: 0; padding-top: 20px; border-top: 2px solid var(--ink); }
+    .review p { font-size: 1.125rem; line-height: 1.5; }
+    .review footer { margin-top: 10px; color: var(--muted); }
+    .how { margin-top: 32px; }
+    .sticky-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: var(--white); border-top: 1px solid var(--border); transition: transform .25s var(--ease); }
+    .sticky-bar .btn { min-height: 50px; padding: 8px 10px; }
     .sticky-bar.is-hidden { transform: translateY(110%); }
-    .lp-footer { padding: 24px 0 32px; background: #0c1115; color: #aeb9b9; font-size: .9rem; text-align: center; }
-    .lp-footer a { color: #dfe7e7; }
-
+    .lp-footer { padding: 28px 0 calc(110px + env(safe-area-inset-bottom)); background: var(--ink); color: var(--on-dark); font-size: .9375rem; text-align: center; }
+    .lp-footer a { color: var(--white); }
     @media (min-width: 821px) {
-      body { padding-bottom: 0; }
       .sticky-bar { display: none; }
-      .lp-hero { padding: 48px 0 16px; }
-      .lp-choices { max-width: 520px; }
-      .lp-card { padding: 32px; }
-      .trust-wrap { display: grid; grid-template-columns: 1fr 2fr; gap: 32px; align-items: start; }
-      .reviews { margin-top: 0; grid-template-columns: 1fr 1fr; }
+      .lp-footer { padding-bottom: 36px; }
+      section.lp-hero { padding: 56px 0 96px; }
+      .lp-hero .container { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; column-gap: 72px; }
+      .lp-hero .container > * { grid-column: 1; }
+      .lp-hero .eyebrow { margin-top: 48px; }
+      .sms-card, .lp-hero .container > .sms-card { grid-column: 2; grid-row: 1 / span 4; margin-top: 0; padding: 64px 40px 36px; border-top-left-radius: 150px; }
+      .sms-card h2, .lp-card h2 { padding-left: 36px; }
+      .lp-card { padding: 64px 48px 40px; border-top-left-radius: 130px; }
+      .trust-wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 80px; align-items: start; }
+      .reviews { margin-top: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
     }
-    @media (max-width: 360px) { .row2, .lp-choices { grid-template-columns: 1fr; } }
+    @media (max-width: 360px) { .row2 { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
   <header class="site-header lp-header">
     <div class="container nav">
-      <a class="brand" href="/" data-track="logo" data-loc="header"><img src="/assets/logo.png" alt="" width="36" height="36"><span>PRMB Cleaning</span></a>
+      <a class="brand" href="/" data-track="logo" data-loc="header"><img src="/assets/brand/prmb-horizontal.svg" alt="PRMB Cleaning" width="275" height="42"></a>
       <a class="btn btn-secondary lp-text-top js-sms" href="#textBuilder" data-track="text_us" data-loc="header">Text us</a>
     </div>
   </header>
@@ -154,7 +149,7 @@
           </div>
           <p class="step">Your message</p>
           <div class="bubble" id="smsPreview" aria-live="polite"></div>
-          <a class="btn btn-primary sms-send js-sms" id="smsSend" href="#textBuilder" data-track="send_text" data-loc="text_builder">💬 Send text message</a>
+          <a class="btn btn-primary sms-send js-sms" id="smsSend" href="#textBuilder" data-track="send_text" data-loc="text_builder">Send text message</a>
           <small class="sms-note" id="smsNote">Opens your Messages app with this text ready. Just add your city and tap send.</small>
           <a class="form-link" href="#quote" data-track="get_quote" data-loc="hero">Prefer a form? Fill it out here →</a>
         </div>

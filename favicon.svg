@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PRMB Cleaning">
-  <circle cx="32" cy="32" r="32" fill="#00e5e6"/>
-  <path d="M19 49V15h15c8 0 13 4 13 11s-5 12-14 12h-6v11h-8Zm8-18h6c4 0 6-2 6-5 0-3-2-4-6-4h-6v9Z" fill="#10151a"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="PRMB Cleaning"><title>PRMB Cleaning</title><rect width="256" height="256" rx="56" fill="#10151A"/><g transform="translate(56 44) scale(.7)"><path fill="#FFFFFF" fill-rule="evenodd" d="M16.8,0h123.2c34.24,0 62,27.76 62,62c0,34.24 -27.76,62 -62,62h-78v99.2c0,9.28 -7.52,16.8 -16.8,16.8h-28.4c-9.28,0 -16.8,-7.52 -16.8,-16.8v-206.4c0,-9.28 7.52,-16.8 16.8,-16.8zM138,44h-76v36h76c9.94,0 18,-8.06 18,-18c0,-9.94 -8.06,-18 -18,-18z"/><path fill="#00E5E6" fill-rule="evenodd" d="M80,142h46v98h-46zM134,240v-54l36,-36l36,36v54z"/></g></svg>

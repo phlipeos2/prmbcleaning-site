@@ -10,9 +10,10 @@
   <meta name="ahrefs-site-verification" content="0e450402dc5fe1bdb6f904eb763f70ae4217c5337024d45d0eb11ba100a2ae49">
   <meta name="msvalidate.01" content="C01D7C20FD90D26048C7F0F2A0350758" />
   <link rel="canonical" href="https://prmbcleaning.com/">
-
-  <!-- Favicon temporário (ciano da marca) — trocar por favicon derivado da logo real assim que assets/logo.png for adicionado -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231FCFC5'/%3E%3Ctext x='32' y='44' font-family='Arial, sans-serif' font-size='34' font-weight='900' fill='%2310151A' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#ffffff">
   <script defer src="/assets/site-events.js"></script>
   <script defer src="/assets/clarity.js"></script>
 
@@ -96,340 +97,26 @@
     "publisher": { "@id": "https://prmbcleaning.com/#business" }
   }
   </script>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
-  <style>
-    :root {
-      /* Design system: Wise (_biblioteca/design-md/wise), reskinado com as cores reais extraídas de assets/logo.png */
-      --color-primary: #00E5E6;
-      --color-primary-active: #6EF2F2;
-      --color-primary-pale: #E0FCFC;
-      --color-on-primary: #0B0F0F;
-
-      --color-ink: #10151A;
-      --color-body: #454745;
-      --color-mute: #5B615F;
-
-      --color-canvas: #ffffff;
-      --color-canvas-soft: #E4FBFB;
-
-      --color-positive: #2ead4b;
-      --color-positive-deep: #0B4A49;
-      --color-negative: #d03238;
-
-      --rounded-sm: 8px;
-      --rounded-md: 12px;
-      --rounded-lg: 16px;
-      --rounded-xl: 24px;
-      --rounded-pill: 9999px;
-
-      --space-xs: 4px;
-      --space-sm: 8px;
-      --space-md: 12px;
-      --space-lg: 16px;
-      --space-xl: 24px;
-      --space-2xl: 32px;
-      --space-3xl: 48px;
-
-      --font: 'Inter', system-ui, -apple-system, sans-serif;
-      --shadow-card: 0 1px 2px rgba(16,21,26,0.04), 0 4px 8px rgba(16,21,26,0.06);
-      --shadow-card-hover: 0 2px 4px rgba(16,21,26,0.04), 0 8px 16px rgba(16,21,26,0.08);
-      --transition: 200ms ease;
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; overflow-x: hidden; }
-    body {
-      margin: 0;
-      font-family: var(--font);
-      color: var(--color-ink);
-      background: var(--color-canvas);
-      overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
-    }
-    img { max-width: 100%; display: block; }
-    a { color: inherit; }
-    .container { max-width: 1200px; margin: 0 auto; padding: 0 var(--space-xl); }
-
-    h1, h2, h3, h4 { font-family: var(--font); margin: 0; line-height: 1.15; }
-    p { margin: 0; }
-
-    .eyebrow {
-      display: inline-flex; align-items: center; gap: var(--space-sm);
-      background: var(--color-primary-pale); color: var(--color-positive-deep);
-      padding: var(--space-xs) var(--space-md); border-radius: var(--rounded-pill);
-      font-size: 0.8125rem; font-weight: 600;
-    }
-
-    /* Buttons */
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: var(--space-sm);
-      font-family: var(--font); font-weight: 600; font-size: 1rem;
-      padding: var(--space-md) var(--space-xl); border-radius: var(--rounded-xl);
-      text-decoration: none; cursor: pointer; border: none;
-      transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
-      min-height: 48px;
-    }
-    .btn-primary { background: var(--color-primary); color: var(--color-on-primary); }
-    .btn-primary:hover { background: var(--color-primary-active); transform: translateY(-2px); box-shadow: var(--shadow-card-hover); }
-    .btn-primary:active { transform: translateY(0); }
-    .btn-secondary { background: var(--color-canvas-soft); color: var(--color-ink); }
-    .btn-secondary:hover { background: #d7f0ec; transform: translateY(-2px); }
-    .btn-outline { background: transparent; color: var(--color-ink); border: 1.5px solid var(--color-ink); }
-    .btn-outline:hover { background: var(--color-ink); color: #fff; }
-    .btn:focus-visible { outline: 3px solid var(--color-primary-active); outline-offset: 2px; }
-    .btn[disabled] { opacity: 0.5; cursor: not-allowed; transform: none !important; }
-    .btn-block { width: 100%; }
-
-    /* Nav */
-    header.nav {
-      position: sticky; top: 0; z-index: 100;
-      background: rgba(255,255,255,0.92); backdrop-filter: blur(8px);
-      border-bottom: 1px solid #eef4f3;
-    }
-    .nav-inner { display: flex; align-items: center; justify-content: space-between; padding: var(--space-md) 0; gap: var(--space-lg); }
-    .brand { display: flex; align-items: center; gap: var(--space-sm); font-weight: 800; font-size: 1.15rem; text-decoration: none; color: var(--color-ink); }
-    .brand img { height: 40px; width: auto; }
-    .nav-links { display: flex; align-items: center; gap: var(--space-xl); list-style: none; margin: 0; padding: 0; }
-    .nav-links a { text-decoration: none; font-weight: 600; font-size: 0.95rem; color: var(--color-ink); transition: color var(--transition); }
-    .nav-links a:hover { color: var(--color-positive-deep); }
-    .nav-cta { display: flex; align-items: center; gap: var(--space-md); }
-    .nav-phone { display: flex; align-items: center; gap: 6px; font-weight: 700; text-decoration: none; color: var(--color-ink); font-size: 0.95rem; }
-    .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: var(--space-sm); }
-    .nav-toggle span { display: block; width: 24px; height: 2px; background: var(--color-ink); margin: 5px 0; transition: var(--transition); }
-
-    /* Hero */
-    .hero { background: var(--color-canvas-soft); padding: 72px 0 var(--space-3xl); }
-    .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: var(--space-3xl); align-items: center; }
-    .hero h1 { font-size: clamp(2.25rem, 4.5vw, 3.5rem); font-weight: 900; letter-spacing: -0.02em; margin: var(--space-lg) 0 var(--space-lg); }
-    .hero h1 em {
-      font-style: normal; color: var(--color-positive-deep);
-      text-decoration: underline; text-decoration-color: var(--color-primary);
-      text-decoration-thickness: 0.3em; text-underline-offset: -0.04em;
-      text-decoration-skip-ink: none;
-    }
-    .hero p.lead { font-size: 1.15rem; color: var(--color-body); line-height: 1.6; max-width: 46ch; margin-bottom: var(--space-xl); }
-    .hero-actions { display: flex; gap: var(--space-md); flex-wrap: wrap; margin-bottom: var(--space-xl); }
-    .hero-trustrow { display: flex; align-items: center; gap: var(--space-lg); flex-wrap: wrap; }
-    .rating-pill { display: flex; align-items: center; gap: var(--space-sm); background: var(--color-canvas); padding: var(--space-sm) var(--space-lg); border-radius: var(--rounded-pill); box-shadow: var(--shadow-card); font-weight: 700; }
-    .rating-pill .stars { color: #ffb400; letter-spacing: 1px; }
-    .hero-video-card {
-      position: relative; border-radius: var(--rounded-xl); overflow: hidden;
-      box-shadow: var(--shadow-card-hover); aspect-ratio: 4 / 5; background: var(--color-ink);
-    }
-    .hero-video { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .hero-video-badge {
-      position: absolute; left: var(--space-xl); bottom: var(--space-xl); right: var(--space-xl);
-      background: var(--color-canvas); border-radius: var(--rounded-lg); padding: var(--space-lg) var(--space-xl);
-      box-shadow: var(--shadow-card-hover);
-    }
-    .hero-video-badge .rating-display { font-size: 2.25rem; font-weight: 900; line-height: 1; }
-    .hero-video-badge .stars-lg { color: #ffb400; font-size: 1.1rem; letter-spacing: 2px; margin: 2px 0; }
-    .hero-video-badge p { color: var(--color-body); font-weight: 600; font-size: 0.85rem; }
-
-    section { padding: var(--space-3xl) 0; }
-    .section-head { text-align: center; max-width: 640px; margin: 0 auto var(--space-2xl); }
-    .section-head h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 900; letter-spacing: -0.01em; }
-    .section-head p { color: var(--color-body); font-size: 1.05rem; margin-top: var(--space-md); line-height: 1.6; }
-
-    /* Services */
-    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--space-xl); }
-    .service-card {
-      background: var(--color-canvas-soft); border-radius: var(--rounded-xl); padding: var(--space-xl);
-      transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
-    }
-    .service-card:hover { background: var(--color-primary-pale); transform: translateY(-4px); box-shadow: var(--shadow-card-hover); }
-    .service-icon { width: 52px; height: 52px; border-radius: var(--rounded-md); background: var(--color-canvas); color: var(--color-positive-deep); display: flex; align-items: center; justify-content: center; margin-bottom: var(--space-lg); }
-    .service-card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: var(--space-sm); }
-    .service-card p { color: var(--color-body); font-size: 0.95rem; line-height: 1.55; }
-
-    /* Gallery */
-    .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-lg); }
-    .gallery-item {
-      margin: 0; border-radius: var(--rounded-xl); overflow: hidden; aspect-ratio: 3 / 4;
-      box-shadow: var(--shadow-card); transition: transform var(--transition), box-shadow var(--transition);
-    }
-    .gallery-item:hover { transform: translateY(-4px); box-shadow: var(--shadow-card-hover); }
-    .gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    @media (max-width: 900px) { .gallery-grid { grid-template-columns: repeat(2, 1fr); } }
-
-    /* Why choose */
-    .why-band { background: var(--color-ink); color: #fff; }
-    .why-band .section-head h2, .why-band .section-head p { color: #fff; }
-    .why-band .section-head p { color: #c7cbd0; }
-    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--space-xl); }
-    .why-item { background: #1c2229; border-radius: var(--rounded-xl); padding: var(--space-xl); }
-    .why-item .why-icon { color: var(--color-primary); font-size: 1.75rem; margin-bottom: var(--space-md); }
-    .why-item h3 { font-size: 1.05rem; margin-bottom: var(--space-sm); }
-    .why-item p { color: #a9b0b6; font-size: 0.9rem; line-height: 1.55; }
-
-    /* Stats */
-    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--space-xl); text-align: center; }
-    .stat { background: var(--color-primary-pale); border-radius: var(--rounded-xl); padding: var(--space-2xl) var(--space-lg); }
-    .stat .num { font-size: 2.75rem; font-weight: 900; color: var(--color-positive-deep); }
-    .stat .label { color: var(--color-body); font-weight: 600; margin-top: var(--space-xs); font-size: 0.95rem; }
-
-    /* Testimonials */
-    .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--space-xl); }
-    .testimonial-card { background: var(--color-canvas); border: 1px solid #e7ece9; border-radius: var(--rounded-xl); padding: var(--space-xl); box-shadow: var(--shadow-card); }
-    .testimonial-card .stars { color: #ffb400; letter-spacing: 2px; margin-bottom: var(--space-md); }
-    .testimonial-card p.quote { color: var(--color-ink); line-height: 1.6; font-size: 0.98rem; margin-bottom: var(--space-lg); min-height: 96px; }
-    .testimonial-author { display: flex; align-items: center; gap: var(--space-md); }
-    .avatar { width: 44px; height: 44px; border-radius: var(--rounded-pill); background: var(--color-primary); color: var(--color-on-primary); display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0; }
-    .testimonial-author .name { font-weight: 700; font-size: 0.92rem; }
-    .testimonial-author .meta { color: var(--color-mute); font-size: 0.82rem; }
-    .google-badge { display: inline-flex; align-items: center; gap: var(--space-sm); margin-top: var(--space-2xl); justify-content: center; width: 100%; color: var(--color-mute); font-size: 0.9rem; }
-
-    /* Service area */
-    .area-band { background: var(--color-canvas-soft); }
-    .area-chips { display: flex; flex-wrap: wrap; gap: var(--space-sm); justify-content: center; }
-    .area-chip { background: var(--color-canvas); padding: var(--space-sm) var(--space-lg); border-radius: var(--rounded-pill); font-weight: 600; font-size: 0.9rem; border: 1px solid #dcece9; }
-
-    /* FAQ */
-    .faq-list { max-width: 760px; margin: 0 auto; }
-    .faq-item { border-bottom: 1px solid #e7ece9; }
-    .faq-q {
-      width: 100%; text-align: left; background: none; border: none; cursor: pointer;
-      padding: var(--space-lg) 0; display: flex; justify-content: space-between; align-items: center;
-      font-family: var(--font); font-size: 1.02rem; font-weight: 700; color: var(--color-ink);
-    }
-    .faq-q:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
-    .faq-icon { font-size: 1.4rem; color: var(--color-positive-deep); transition: transform var(--transition); flex-shrink: 0; margin-left: var(--space-md); }
-    .faq-a { max-height: 0; overflow: hidden; transition: max-height 350ms ease; }
-    .faq-a p { color: var(--color-body); line-height: 1.6; padding-bottom: var(--space-lg); }
-
-    /* Contact */
-    .contact-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: var(--space-3xl); }
-    .contact-info h2 { font-size: clamp(1.75rem, 3vw, 2.25rem); font-weight: 900; margin-bottom: var(--space-md); }
-    .contact-info p.lead { color: var(--color-body); line-height: 1.6; margin-bottom: var(--space-xl); }
-    .contact-rows { display: grid; gap: var(--space-lg); }
-    .contact-row { display: flex; gap: var(--space-md); align-items: flex-start; }
-    .contact-row .icon-badge { width: 44px; height: 44px; border-radius: var(--rounded-md); background: var(--color-primary-pale); color: var(--color-positive-deep); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-    .contact-row a { text-decoration: none; font-weight: 600; color: var(--color-ink); }
-    .contact-row .sub { color: var(--color-mute); font-size: 0.88rem; }
-
-    .form-card { background: var(--color-canvas-soft); border-radius: var(--rounded-xl); padding: var(--space-2xl); }
-    .form-group { margin-bottom: var(--space-lg); }
-    .form-group label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: var(--space-sm); }
-    .form-group input, .form-group select, .form-group textarea {
-      width: 100%; font-family: var(--font); font-size: 1rem; padding: var(--space-md) var(--space-lg);
-      border: 1.5px solid #d3ded9; border-radius: var(--rounded-md); background: var(--color-canvas);
-      color: var(--color-ink); transition: border-color var(--transition);
-    }
-    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
-      outline: none; border-color: var(--color-ink); box-shadow: 0 0 0 3px var(--color-primary-pale);
-    }
-    .form-group textarea { resize: vertical; min-height: 110px; }
-    .form-error { color: var(--color-negative); font-size: 0.82rem; margin-top: var(--space-xs); display: none; }
-    .form-group.invalid input, .form-group.invalid textarea { border-color: var(--color-negative); }
-    .form-group.invalid .form-error { display: block; }
-    .form-success {
-      display: none; background: var(--color-primary-pale); border: 1px solid var(--color-primary);
-      color: var(--color-positive-deep); border-radius: var(--rounded-md); padding: var(--space-lg);
-      font-weight: 600; margin-bottom: var(--space-lg);
-    }
-    .form-note { font-size: 0.8rem; color: var(--color-mute); margin-top: var(--space-sm); }
-    .honeypot { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
-
-    /* Ícones Phosphor, peso "regular" (sprite inline no topo do body) — preenchido, cor herdada via currentColor */
-    .icon {
-      width: 1.15em; height: 1.15em; flex-shrink: 0;
-      fill: currentColor; stroke: none;
-      vertical-align: -0.2em;
-    }
-    .icon-lg { width: 1.5rem; height: 1.5rem; }
-    .icon-xl { width: 1.75rem; height: 1.75rem; }
-    .icon-star { fill: #ffb400; }
-
-    /* Final CTA */
-    .final-cta { background: linear-gradient(135deg, var(--color-ink) 0%, #1c2229 100%); color: #fff; text-align: center; }
-    .final-cta h2 { font-size: clamp(1.75rem, 3.5vw, 2.5rem); font-weight: 900; margin-bottom: var(--space-md); }
-    .final-cta p { color: #c7cbd0; margin-bottom: var(--space-xl); font-size: 1.05rem; }
-    .final-cta .hero-actions { justify-content: center; }
-
-    /* Footer */
-    footer.site-footer { background: var(--color-ink); color: #c7cbd0; padding: var(--space-3xl) 0 var(--space-xl); }
-    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.3fr; gap: var(--space-2xl); margin-bottom: var(--space-2xl); }
-    .footer-brand .brand { color: #fff; margin-bottom: var(--space-md); }
-    .footer-brand p { font-size: 0.9rem; line-height: 1.6; color: #a9b0b6; }
-    footer h3 { color: #fff; font-size: 0.95rem; margin-bottom: var(--space-lg); }
-    footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--space-md); }
-    footer a { text-decoration: none; color: #a9b0b6; font-size: 0.9rem; transition: color var(--transition); }
-    footer a:hover { color: var(--color-primary); }
-    .footer-bottom { border-top: 1px solid #2a3138; padding-top: var(--space-xl); text-align: center; font-size: 0.85rem; color: #7d848a; }
-
-    /* Phone FAB */
-    .phone-fab {
-      position: fixed; bottom: 24px; right: 24px; z-index: 999;
-      background: var(--color-primary); color: var(--color-on-primary);
-      width: 60px; height: 60px; border-radius: var(--rounded-pill);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1.6rem; text-decoration: none; box-shadow: var(--shadow-card-hover);
-      transition: transform var(--transition), opacity var(--transition);
-    }
-    .phone-fab:hover { transform: scale(1.08); }
-    .phone-fab.is-hidden { opacity: 0; pointer-events: none; transform: scale(0.8); }
-
-    @media (prefers-reduced-motion: reduce) {
-      * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
-    }
-
-    @media (max-width: 900px) {
-      .hero-grid, .contact-grid { grid-template-columns: 1fr; }
-      .footer-grid { grid-template-columns: 1fr 1fr; }
-    }
-    @media (max-width: 720px) {
-      .nav-links, .nav-phone-desktop { display: none; }
-      .nav-toggle { display: block; }
-      header.nav.open .nav-links {
-        display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-lg);
-        position: absolute; top: 100%; left: 0; right: 0; background: var(--color-canvas);
-        padding: var(--space-xl); border-bottom: 1px solid #eef4f3;
-      }
-      .footer-grid { grid-template-columns: 1fr; gap: var(--space-xl); }
-    }
-  </style>
+  <script>(function(d){d.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&window.WebGLRenderingContext)d.classList.add('fog-on')})(document.documentElement)</script>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/host-grotesk-var.woff2" crossorigin>
+  <link rel="preload" as="image" type="image/webp" href="/assets/img/hero-port-1024.webp" imagesrcset="/assets/img/hero-port-720.webp 720w, /assets/img/hero-port-1024.webp 1024w" imagesizes="100vw" media="(max-aspect-ratio: 1/1), (max-width: 760px)" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/prmb.css">
+  <link rel="stylesheet" href="/assets/home.css">
 </head>
-<body>
-
-  <!-- Sprite de ícones Phosphor, peso "regular" (MIT) — inline pra não depender de JS/CDN extra. Ver _biblioteca/icones.md pra reusar em outros clientes. -->
-  <svg style="display:none" aria-hidden="true">
-    <defs>
-      <symbol id="icon-phone" viewBox="0 0 256 256"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"/></symbol>
-      <symbol id="icon-sparkles" viewBox="0 0 256 256"><path d="M197.58,129.06,146,110l-19-51.62a15.92,15.92,0,0,0-29.88,0L78,110l-51.62,19a15.92,15.92,0,0,0,0,29.88L78,178l19,51.62a15.92,15.92,0,0,0,29.88,0L146,178l51.62-19a15.92,15.92,0,0,0,0-29.88ZM137,164.22a8,8,0,0,0-4.74,4.74L112,223.85,91.78,169A8,8,0,0,0,87,164.22L32.15,144,87,123.78A8,8,0,0,0,91.78,119L112,64.15,132.22,119a8,8,0,0,0,4.74,4.74L191.85,144ZM144,40a8,8,0,0,1,8-8h16V16a8,8,0,0,1,16,0V32h16a8,8,0,0,1,0,16H184V64a8,8,0,0,1-16,0V48H152A8,8,0,0,1,144,40ZM248,88a8,8,0,0,1-8,8h-8v8a8,8,0,0,1-16,0V96h-8a8,8,0,0,1,0-16h8V72a8,8,0,0,1,16,0v8h8A8,8,0,0,1,248,88Z"/></symbol>
-      <symbol id="icon-shield-check" viewBox="0 0 256 256"><path d="M208,40H48A16,16,0,0,0,32,56v56c0,52.72,25.52,84.67,46.93,102.19,23.06,18.86,46,25.26,47,25.53a8,8,0,0,0,4.2,0c1-.27,23.91-6.67,47-25.53C198.48,196.67,224,164.72,224,112V56A16,16,0,0,0,208,40Zm0,72c0,37.07-13.66,67.16-40.6,89.42A129.3,129.3,0,0,1,128,223.62a128.25,128.25,0,0,1-38.92-21.81C61.82,179.51,48,149.3,48,112l0-56,160,0ZM82.34,141.66a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32l-56,56a8,8,0,0,1-11.32,0Z"/></symbol>
-      <symbol id="icon-leaf" viewBox="0 0 256 256"><path d="M223.45,40.07a8,8,0,0,0-7.52-7.52C139.8,28.08,78.82,51,52.82,94a87.09,87.09,0,0,0-12.76,49c.57,15.92,5.21,32,13.79,47.85l-19.51,19.5a8,8,0,0,0,11.32,11.32l19.5-19.51C81,210.73,97.09,215.37,113,215.94q1.67.06,3.33.06A86.93,86.93,0,0,0,162,203.18C205,177.18,227.93,116.21,223.45,40.07ZM153.75,189.5c-22.75,13.78-49.68,14-76.71.77l88.63-88.62a8,8,0,0,0-11.32-11.32L65.73,179c-13.19-27-13-54,.77-76.71,22.09-36.47,74.6-56.44,141.31-54.06C210.2,114.89,190.22,167.41,153.75,189.5Z"/></symbol>
-      <symbol id="icon-clock" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/></symbol>
-      <symbol id="icon-badge-check" viewBox="0 0 256 256"><path d="M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-11.55,39.29c-4.79,5-9.75,10.17-12.38,16.52-2.52,6.1-2.63,13.07-2.73,19.82-.1,7-.21,14.33-3.32,17.43s-10.39,3.22-17.43,3.32c-6.75.1-13.72.21-19.82,2.73-6.35,2.63-11.52,7.59-16.52,12.38S132,224,128,224s-9.15-4.92-14.11-9.69-10.17-9.75-16.52-12.38c-6.1-2.52-13.07-2.63-19.82-2.73-7-.1-14.33-.21-17.43-3.32s-3.22-10.39-3.32-17.43c-.1-6.75-.21-13.72-2.73-19.82-2.63-6.35-7.59-11.52-12.38-16.52S32,132,32,128s4.92-9.15,9.69-14.11,9.75-10.17,12.38-16.52c2.52-6.1,2.63-13.07,2.73-19.82.1-7,.21-14.33,3.32-17.43S70.51,56.9,77.55,56.8c6.75-.1,13.72-.21,19.82-2.73,6.35-2.63,11.52-7.59,16.52-12.38S124,32,128,32s9.15,4.92,14.11,9.69,10.17,9.75,16.52,12.38c6.1,2.52,13.07,2.63,19.82,2.73,7,.1,14.33.21,17.43,3.32s3.22,10.39,3.32,17.43c.1,6.75.21,13.72,2.73,19.82,2.63,6.35,7.59,11.52,12.38,16.52S224,124,224,128,219.08,137.15,214.31,142.11ZM173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34Z"/></symbol>
-      <symbol id="icon-home" viewBox="0 0 256 256"><path d="M219.31,108.68l-80-80a16,16,0,0,0-22.62,0l-80,80A15.87,15.87,0,0,0,32,120v96a8,8,0,0,0,8,8h64a8,8,0,0,0,8-8V160h32v56a8,8,0,0,0,8,8h64a8,8,0,0,0,8-8V120A15.87,15.87,0,0,0,219.31,108.68ZM208,208H160V152a8,8,0,0,0-8-8H104a8,8,0,0,0-8,8v56H48V120l80-80,80,80Z"/></symbol>
-      <symbol id="icon-building-2" viewBox="0 0 256 256"><path d="M240,208H224V96a16,16,0,0,0-16-16H144V32a16,16,0,0,0-24.88-13.32L39.12,72A16,16,0,0,0,32,85.34V208H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM208,96V208H144V96ZM48,85.34,128,32V208H48ZM112,112v16a8,8,0,0,1-16,0V112a8,8,0,1,1,16,0Zm-32,0v16a8,8,0,0,1-16,0V112a8,8,0,1,1,16,0Zm0,56v16a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm32,0v16a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Z"/></symbol>
-      <symbol id="icon-door-open" viewBox="0 0 256 256"><path d="M232,216H208V40a16,16,0,0,0-16-16H64A16,16,0,0,0,48,40V216H24a8,8,0,0,0,0,16H232a8,8,0,0,0,0-16Zm-40,0H176V40h16ZM64,40h96V216H64Zm80,92a12,12,0,1,1-12-12A12,12,0,0,1,144,132Z"/></symbol>
-      <symbol id="icon-droplets" viewBox="0 0 256 256"><path d="M174,47.75a254.19,254.19,0,0,0-41.45-38.3,8,8,0,0,0-9.18,0A254.19,254.19,0,0,0,82,47.75C54.51,79.32,40,112.6,40,144a88,88,0,0,0,176,0C216,112.6,201.49,79.32,174,47.75ZM128,216a72.08,72.08,0,0,1-72-72c0-57.23,55.47-105,72-118,16.53,13,72,60.75,72,118A72.08,72.08,0,0,1,128,216Zm55.89-62.66a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68Z"/></symbol>
-      <symbol id="icon-party-popper" viewBox="0 0 256 256"><path d="M111.49,52.63a15.8,15.8,0,0,0-26,5.77L33,202.78A15.83,15.83,0,0,0,47.76,224a16,16,0,0,0,5.46-1l144.37-52.5a15.8,15.8,0,0,0,5.78-26Zm-8.33,135.21-35-35,13.16-36.21,58.05,58.05Zm-55,20,14-38.41,24.45,24.45ZM156,168.64,87.36,100l13-35.87,91.43,91.43ZM160,72a37.8,37.8,0,0,1,3.84-15.58C169.14,45.83,179.14,40,192,40c6.7,0,11-2.29,13.65-7.21A22,22,0,0,0,208,23.94,8,8,0,0,1,224,24c0,12.86-8.52,32-32,32-6.7,0-11,2.29-13.65,7.21A22,22,0,0,0,176,72.06,8,8,0,0,1,160,72ZM136,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm101.66,82.34a8,8,0,1,1-11.32,11.31l-16-16a8,8,0,0,1,11.32-11.32Zm4.87-42.75-24,8a8,8,0,0,1-5.06-15.18l24-8a8,8,0,0,1,5.06,15.18Z"/></symbol>
-      <symbol id="icon-hard-hat" viewBox="0 0 256 256"><path d="M224,152V136a96.37,96.37,0,0,0-64-90.51V40a16,16,0,0,0-16-16H112A16,16,0,0,0,96,40v5.49A96.37,96.37,0,0,0,32,136v16a16,16,0,0,0-16,16v24a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V168A16,16,0,0,0,224,152Zm-16-16v16H160V62.67A80.36,80.36,0,0,1,208,136ZM144,40V152H112V40ZM48,136A80.36,80.36,0,0,1,96,62.67V152H48Zm176,56H32V168H224v24Z"/></symbol>
-      <symbol id="icon-spray-can" viewBox="0 0 256 256"><path d="M200,80a8,8,0,0,0,8-8,56.06,56.06,0,0,0-56-56H80A16,16,0,0,0,64,32V80a24,24,0,0,1-24,24,8,8,0,0,0,0,16A40,40,0,0,0,80,80h32v24.62a23.87,23.87,0,0,1-9,18.74L87,136.15a39.79,39.79,0,0,0-15,31.23V224a16,16,0,0,0,16,16H192a16,16,0,0,0,16-16V211.47A270.88,270.88,0,0,0,174,80ZM80,32h72a40.08,40.08,0,0,1,39.2,32H80ZM192,211.47V224H88V167.38a23.87,23.87,0,0,1,9-18.74l16-12.79a39.79,39.79,0,0,0,15-31.23V80h27.52A254.86,254.86,0,0,1,192,211.47Z"/></symbol>
-      <symbol id="icon-star" viewBox="0 0 256 256"><path d="M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.56,7.91l14.88,62.8a.37.37,0,0,1-.17.48c-.18.14-.23.11-.38,0l-54.72-33.65a8,8,0,0,0-8.38,0L69.09,215.94c-.15.09-.19.12-.38,0a.37.37,0,0,1-.17-.48l14.88-62.8a8,8,0,0,0-2.56-7.91l-48.7-42c-.12-.1-.23-.19-.13-.5s.18-.27.33-.29l63.92-5.16A8,8,0,0,0,103,91.86l24.62-59.61c.08-.17.11-.25.35-.25s.27.08.35.25L153,91.86a8,8,0,0,0,6.75,4.92l63.92,5.16c.15,0,.24,0,.33.29S224,102.63,223.84,102.73Z"/></symbol>
-      <symbol id="icon-mail" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></symbol>
-      <symbol id="icon-map-pin" viewBox="0 0 256 256"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></symbol>
-      <symbol id="icon-check-circle" viewBox="0 0 256 256"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></symbol>
-      <symbol id="icon-message-circle" viewBox="0 0 256 256"><path d="M128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></symbol>
-    </defs>
+<body class="home">
+  <a class="skip-link" href="#top">Skip to content</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-star" viewBox="0 0 20 20"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.1 1.1 6L10 15.1 4.7 18l1.1-6L1.4 7.9l6-.8z"/></symbol>
+    <symbol id="i-stars" viewBox="0 0 108 20"><use href="#i-star" width="20" height="20"/><use href="#i-star" x="22" width="20" height="20"/><use href="#i-star" x="44" width="20" height="20"/><use href="#i-star" x="66" width="20" height="20"/><use href="#i-star" x="88" width="20" height="20"/></symbol>
+    <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-5 4v-4H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 9.5h8M8 12.5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.5 11h6M9.5 15h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
   </svg>
 
-  <header class="nav" id="siteNav">
-    <div class="container nav-inner">
-      <a href="#top" class="brand">
-        <img src="assets/logo.png" alt="PRMB Cleaning logo" width="40" height="40" onerror="this.style.display='none'">
-        PRMB Cleaning
-      </a>
-      <nav>
-        <ul class="nav-links">
+  <header class="site-header" id="siteNav">
+    <div class="container nav">
+      <a href="#top" class="brand"><img src="/assets/brand/prmb-horizontal.svg" alt="PRMB Cleaning" width="275" height="42"></a>
+      <nav class="home-nav" id="homeNav" aria-label="Primary">
+        <ul class="nav-list">
           <li><a href="#services">Services</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#reviews">Reviews</a></li>
@@ -438,362 +125,214 @@
         </ul>
       </nav>
       <div class="nav-cta">
-        <a href="tel:+13853149098" class="nav-phone nav-phone-desktop"><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg> (385) 314-9098</a>
-        <a href="#contact" class="btn btn-primary">Request a Quote</a>
-        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="siteNav">
-          <span></span><span></span><span></span>
-        </button>
+        <a href="tel:+13853149098" class="nav-phone">(385) 314-9098</a>
+        <a href="#contact" class="btn btn-primary"><span>Request a </span>Quote</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="homeNav"><span></span><span></span></button>
       </div>
     </div>
   </header>
 
   <main id="top">
-
     <!-- HERO -->
-    <section class="hero">
-      <div class="container hero-grid">
+    <section class="glass" data-fog>
+      <div class="hero-photo">
+        <picture>
+          <source media="(max-aspect-ratio: 1/1), (max-width: 760px)" type="image/webp" srcset="/assets/img/hero-port-720.webp 720w, /assets/img/hero-port-1024.webp 1024w" sizes="100vw">
+          <img src="/assets/img/hero-land-1536.webp" srcset="/assets/img/hero-land-1024.webp 1024w, /assets/img/hero-land-1536.webp 1536w" sizes="100vw" width="1536" height="1024" fetchpriority="high" alt="A clean, sunlit dining room looking out on the snow-covered Wasatch mountains">
+        </picture>
+      </div>
+      <div class="container glass-in">
         <div>
-          <span class="eyebrow" data-aos="fade-down"><svg class="icon" aria-hidden="true"><use href="#icon-sparkles"/></svg> Serving Utah communities Monday–Saturday</span>
-          <h1 data-aos="fade-up" data-aos-delay="100">Spotless homes and offices, <em>backed by real 5-star reviews</em></h1>
-          <p class="lead" data-aos="fade-up" data-aos-delay="150">
-            PRMB Cleaning provides residential and commercial cleaning in listed Utah communities —
-            from Bountiful to American Fork, plus Park City. The public Google profile displays a 5.0★ rating from 9 reviews.
-          </p>
-          <div class="hero-actions" data-aos="fade-up" data-aos-delay="200">
-            <a href="#contact" class="btn btn-primary">Request a Quote</a>
-            <a href="tel:+13853149098" class="btn btn-secondary"><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg> Call (385) 314-9098</a>
-          </div>
-          <div class="hero-trustrow" data-aos="fade-up" data-aos-delay="250">
-            <div class="rating-pill"><span class="stars">★★★★★</span> 5.0 on Google (9 reviews)</div>
-          </div>
+          <h1>Spotless homes and offices, backed by real 5-star reviews</h1>
+          <p class="lead">Residential and commercial cleaning from Bountiful to American Fork, plus Park City.</p>
+          <p class="rating"><span class="stars"><svg style="width:5.4em;height:1em" aria-hidden="true"><use href="#i-stars"/></svg></span> 5.0 on Google (9 reviews)</p>
         </div>
-
-        <div class="hero-video-card" data-aos="fade-left" data-aos-delay="150">
-          <video id="heroVideo" class="hero-video" poster="assets/hero-poster.jpg" muted loop playsinline aria-hidden="true">
-            <source src="assets/hero-video.mp4" type="video/mp4">
-          </video>
-          <div class="hero-video-badge">
-            <div class="rating-display">5.0</div>
-            <div class="stars-lg">★★★★★</div>
-            <p>from 9 verified Google reviews</p>
-          </div>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Request a Quote</a>
+          <a href="tel:+13853149098" class="btn btn-secondary">Call (385) 314-9098</a>
         </div>
       </div>
+      <p class="wipe-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17c3-8 9-11 17-11"/><path d="M15 2.5L20.5 6 16 10.500"/></svg><span>Go on, wipe the screen</span></p>
     </section>
 
     <!-- SERVICES -->
     <section id="services">
-      <div class="container">
-        <div class="section-head" data-aos="fade-up">
-          <span class="eyebrow">What we do</span>
-          <h2 style="margin-top:var(--space-md);">Cleaning services for every need</h2>
-          <p>Comprehensive residential and commercial solutions, tailored to your space and schedule.</p>
+      <div class="container services-in">
+        <div>
+          <div class="section-head">
+            <h2>Cleaning services for every need</h2>
+            <p>Comprehensive residential and commercial solutions, tailored to your space and schedule.</p>
+          </div>
+          <ul class="svc-list slides" data-slides="auto">
+            <li class="svc"><img class="svc-thumb" src="/assets/img/kitchen-400.webp" srcset="/assets/img/kitchen-400.webp 400w, /assets/img/kitchen-720.webp 720w, /assets/img/kitchen-1200.webp 1200w" sizes="(max-width: 900px) 78vw, 44vw" width="1200" height="800" loading="lazy" decoding="async" alt=""><h3><a href="/services/house-cleaning">Residential Cleaning</a></h3><p>Regular housekeeping and deep cleaning for your home, on a schedule that works for you.</p></li>
+            <li class="svc"><img class="svc-thumb" src="/assets/img/office-400.webp" srcset="/assets/img/office-400.webp 400w, /assets/img/office-720.webp 720w, /assets/img/office-1200.webp 1200w" sizes="(max-width: 900px) 78vw, 44vw" width="1200" height="800" loading="lazy" decoding="async" alt=""><h3><a href="/services/commercial-cleaning">Commercial Cleaning</a></h3><p>One-time and recurring cleaning scopes for offices and other business spaces.</p></li>
+            <li class="svc"><img class="svc-thumb" src="/assets/img/shower-360.webp" srcset="/assets/img/shower-360.webp 360w, /assets/img/shower-600.webp 600w, /assets/img/shower-900.webp 900w" sizes="(max-width: 900px) 78vw, 44vw" width="900" height="1350" loading="lazy" decoding="async" alt=""><h3><a href="/services/deep-cleaning">Deep Cleaning</a></h3><p>Thorough top-to-bottom cleaning that reaches every corner: grout, appliances, baseboards.</p></li>
+            <li class="svc"><img class="svc-thumb" src="/assets/img/moveout-400.webp" srcset="/assets/img/moveout-400.webp 400w, /assets/img/moveout-720.webp 720w, /assets/img/moveout-1200.webp 1200w" sizes="(max-width: 900px) 78vw, 44vw" width="1200" height="800" loading="lazy" decoding="async" alt=""><h3><a href="/services/move-in-move-out-cleaning">Move In/Out Cleaning</a></h3><p>Get your deposit back or start fresh in your new home with a spotless, landlord-ready clean.</p></li>
+            <li class="svc"><img class="svc-thumb" src="/assets/img/keys-400.webp" srcset="/assets/img/keys-400.webp 400w, /assets/img/keys-720.webp 720w, /assets/img/keys-1200.webp 1200w" sizes="(max-width: 900px) 78vw, 44vw" width="1200" height="800" loading="lazy" decoding="async" alt=""><h3><a href="/services/apartment-turnover-cleaning">Apartment Turnover Cleaning</a></h3><p>Full move-out cleans and touch-ups for property managers, requested by text and invoiced per unit.</p></li>
+            <li class="svc"><img class="svc-thumb" src="/assets/img/airbnb-400.webp" srcset="/assets/img/airbnb-400.webp 400w, /assets/img/airbnb-720.webp 720w, /assets/img/airbnb-1200.webp 1200w" sizes="(max-width: 900px) 78vw, 44vw" width="1200" height="800" loading="lazy" decoding="async" alt=""><h3><a href="/services/airbnb-vacation-rental-cleaning">Airbnb &amp; Vacation Rental Cleaning</a></h3><p>Guest-ready turnovers between check-out and check-in, following the host's checklist.</p></li>
+            <li class="svc"><img class="svc-thumb" src="/assets/img/postconstr-400.webp" srcset="/assets/img/postconstr-400.webp 400w, /assets/img/postconstr-720.webp 720w, /assets/img/postconstr-1200.webp 1200w" sizes="(max-width: 900px) 78vw, 44vw" width="1200" height="800" loading="lazy" decoding="async" alt=""><h3><a href="/services/post-construction-cleaning">Post-Construction Cleaning</a></h3><p>Dust, debris and residue removal so your newly built or renovated space is move-in ready.</p></li>
+            <li class="svc"><img class="svc-thumb" src="/assets/img/kit-400.webp" srcset="/assets/img/kit-400.webp 400w, /assets/img/kit-720.webp 720w, /assets/img/kit-1200.webp 1200w" sizes="(max-width: 900px) 78vw, 44vw" width="1200" height="800" loading="lazy" decoding="async" alt=""><h3>Custom Cleaning Scope</h3><p>Share the space and result you need so availability and inclusions can be confirmed.</p></li>
+          </ul>
+          <p class="svc-more"><a href="/pricing">See starting prices and how quotes are calculated</a></p>
         </div>
-        <div class="services-grid">
-          <div class="service-card" data-aos="fade-up" data-aos-delay="0">
-            <div class="service-icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#icon-home"/></svg></div>
-            <h3><a href="/services/house-cleaning">Residential Cleaning</a></h3>
-            <p>Regular housekeeping and deep cleaning for your home, on a schedule that works for you.</p>
-          </div>
-          <div class="service-card" data-aos="fade-up" data-aos-delay="50">
-            <div class="service-icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#icon-building-2"/></svg></div>
-            <h3><a href="/services/commercial-cleaning">Commercial Cleaning</a></h3>
-            <p>One-time and recurring cleaning scopes for offices and other business spaces.</p>
-          </div>
-          <div class="service-card" data-aos="fade-up" data-aos-delay="100">
-            <div class="service-icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#icon-sparkles"/></svg></div>
-            <h3><a href="/services/deep-cleaning">Deep Cleaning</a></h3>
-            <p>Thorough top-to-bottom cleaning that reaches every corner — grout, appliances, baseboards.</p>
-          </div>
-          <div class="service-card" data-aos="fade-up" data-aos-delay="150">
-            <div class="service-icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#icon-door-open"/></svg></div>
-            <h3><a href="/services/move-in-move-out-cleaning">Move In/Out Cleaning</a></h3>
-            <p>Get your deposit back or start fresh in your new home with a spotless, landlord-ready clean.</p>
-          </div>
-          <div class="service-card" data-aos="fade-up" data-aos-delay="200">
-            <div class="service-icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#icon-droplets"/></svg></div>
-            <h3><a href="/services/apartment-turnover-cleaning">Apartment Turnover Cleaning</a></h3>
-            <p>Full move-out cleans and touch-ups for property managers, requested by text and invoiced per unit.</p>
-          </div>
-          <div class="service-card" data-aos="fade-up" data-aos-delay="250">
-            <div class="service-icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#icon-sparkles"/></svg></div>
-            <h3><a href="/services/airbnb-vacation-rental-cleaning">Airbnb &amp; Vacation Rental Cleaning</a></h3>
-            <p>Guest-ready turnovers between check-out and check-in, following the host's checklist.</p>
-          </div>
-          <div class="service-card" data-aos="fade-up" data-aos-delay="300">
-            <div class="service-icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#icon-hard-hat"/></svg></div>
-            <h3><a href="/services/post-construction-cleaning">Post-Construction Cleaning</a></h3>
-            <p>Dust, debris and residue removal so your newly built or renovated space is move-in ready.</p>
-          </div>
-          <div class="service-card" data-aos="fade-up" data-aos-delay="350">
-            <div class="service-icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#icon-spray-can"/></svg></div>
-            <h3>Custom Cleaning Scope</h3>
-            <p>Share the space and result you need so availability and inclusions can be confirmed.</p>
-          </div>
-        </div>
-        <p style="text-align:center;margin-top:var(--space-lg);"><a href="/pricing">See starting prices and how quotes are calculated</a></p>
+        <div class="svc-stage" id="svcStage" aria-hidden="true"></div>
       </div>
     </section>
 
     <!-- GALLERY -->
-    <section class="gallery-band" style="background:var(--color-canvas-soft);">
-      <div class="container">
-        <div class="section-head" data-aos="fade-up">
-          <span class="eyebrow">What a visit looks like</span>
-          <h2 style="margin-top:var(--space-md);">Hands-on care, room by room</h2>
-          <p>The same level of attention — counters to faucets to floors — that every PRMB Cleaning visit includes.</p>
+    <section class="rooms mist" id="rooms">
+      <div class="rooms-in">
+        <div class="rooms-head">
+          <h2>Hands-on care, room by room</h2>
+          <p>The same level of attention, counters to faucets to floors, that every PRMB Cleaning visit includes.</p>
         </div>
-        <div class="gallery-grid">
-          <figure class="gallery-item" data-aos="zoom-in" data-aos-delay="0">
-            <img src="assets/gallery-kitchen.jpg" alt="Cleaner in pink gloves spraying and wiping down a kitchen counter" loading="lazy" width="700" height="1050">
-          </figure>
-          <figure class="gallery-item" data-aos="zoom-in" data-aos-delay="50">
-            <img src="assets/gallery-bathroom.jpg" alt="Cleaner in yellow gloves scrubbing a bathroom faucet with soap suds" loading="lazy" width="700" height="1050">
-          </figure>
-          <figure class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
-            <img src="assets/gallery-vacuum.jpg" alt="Cleaner in protective coveralls vacuuming a modern living room floor" loading="lazy" width="700" height="467">
-          </figure>
-          <figure class="gallery-item" data-aos="zoom-in" data-aos-delay="150">
-            <img src="assets/gallery-mirror.jpg" alt="Cleaner wiping a round bathroom mirror with a paper towel" loading="lazy" width="700" height="1050">
-          </figure>
+        <div class="rooms-track slides" data-slides="auto" id="roomsTrack" tabindex="0" role="region" aria-label="Photos of cleaning, room by room">
+          <figure class="room"><div class="room-pic"><img src="/assets/img/hand-counter-600.webp" srcset="/assets/img/hand-counter-360.webp 360w, /assets/img/hand-counter-600.webp 600w, /assets/img/hand-counter-900.webp 900w" sizes="(max-width: 900px) 74vw, 34vw" width="900" height="1350" loading="lazy" decoding="async" alt="A hand wiping a stone kitchen counter with a teal cloth"></div><figcaption>Counters</figcaption></figure>
+          <figure class="room"><div class="room-pic"><img src="/assets/img/hand-faucet-600.webp" srcset="/assets/img/hand-faucet-360.webp 360w, /assets/img/hand-faucet-600.webp 600w, /assets/img/hand-faucet-900.webp 900w" sizes="(max-width: 900px) 74vw, 34vw" width="900" height="1350" loading="lazy" decoding="async" alt="A gloved hand polishing a chrome bathroom faucet"></div><figcaption>Faucets</figcaption></figure>
+          <figure class="room wide"><div class="room-pic"><img src="/assets/img/vacuum-720.webp" srcset="/assets/img/vacuum-400.webp 400w, /assets/img/vacuum-720.webp 720w, /assets/img/vacuum-1200.webp 1200w" sizes="(max-width: 900px) 74vw, 60vw" width="1200" height="800" loading="lazy" decoding="async" alt="Vacuuming a carpeted living room in clean, even stripes"></div><figcaption>Floors</figcaption></figure>
+          <figure class="room"><div class="room-pic"><img src="/assets/img/hand-mirror-600.webp" srcset="/assets/img/hand-mirror-360.webp 360w, /assets/img/hand-mirror-600.webp 600w, /assets/img/hand-mirror-900.webp 900w" sizes="(max-width: 900px) 74vw, 34vw" width="900" height="1350" loading="lazy" decoding="async" alt="A hand drying a bathroom mirror with a folded cloth"></div><figcaption>Mirrors</figcaption></figure>
         </div>
       </div>
     </section>
 
     <!-- WHY CHOOSE US -->
-    <section class="why-band" id="about">
-      <div class="container">
-        <div class="section-head" data-aos="fade-up">
-          <span class="eyebrow" style="background:#1c2229; color: var(--color-primary);">Why PRMB Cleaning</span>
-          <h2 style="margin-top:var(--space-md);">A team clients trust enough to invite back</h2>
-          <p>Run by Phillippe &amp; Rafaela — real reviewers mention them by name for a reason.</p>
-        </div>
-        <div class="why-grid">
-          <div class="why-item" data-aos="fade-up" data-aos-delay="0">
-            <div class="why-icon"><svg class="icon icon-xl" aria-hidden="true"><use href="#icon-shield-check"/></svg></div>
-            <h3>Clear Scope</h3>
-            <p>Tasks, priorities and practical details are discussed before scheduling.</p>
+    <section class="why" id="about">
+      <div class="why-in">
+        <div class="container">
+          <div class="why-grid">
+            <div class="section-head">
+              <h2>A team clients trust enough to invite back</h2>
+              <p>Run by Phelipe &amp; Rafaela. Real reviewers mention them by name for a reason.</p>
+            </div>
+            <figure class="house" aria-hidden="true">
+              <div class="house-stage" id="houseStage"></div>
+              <figcaption id="houseRead">Every room gets its turn</figcaption>
+            </figure>
           </div>
-          <div class="why-item" data-aos="fade-up" data-aos-delay="100">
-            <div class="why-icon"><svg class="icon icon-xl" aria-hidden="true"><use href="#icon-star"/></svg></div>
-            <h3>5.0★ Track Record</h3>
-            <p>The public Google profile displayed a 5.0 rating from 9 reviews in September 2026.</p>
-          </div>
-          <div class="why-item" data-aos="fade-up" data-aos-delay="200">
-            <div class="why-icon"><svg class="icon icon-xl" aria-hidden="true"><use href="#icon-leaf"/></svg></div>
-            <h3>Product Preferences</h3>
-            <p>Tell us about preferred products, surfaces or access requirements during the quote.</p>
-          </div>
-          <div class="why-item" data-aos="fade-up" data-aos-delay="300">
-            <div class="why-icon"><svg class="icon icon-xl" aria-hidden="true"><use href="#icon-badge-check"/></svg></div>
-            <h3>Direct Communication</h3>
-            <p>If something does not match the agreed scope, contact us so we can review it.</p>
-          </div>
+          <ul class="why-list slides" data-slides="auto">
+            <li><h3>Clear Scope</h3><p>Tasks, priorities and practical details are discussed before scheduling.</p></li>
+            <li><h3>5.0★ Track Record</h3><p>The public Google profile displayed a 5.0 rating from 9 reviews in September 2026.</p></li>
+            <li><h3>Product Preferences</h3><p>Tell us about preferred products, surfaces or access requirements during the quote.</p></li>
+            <li><h3>Direct Communication</h3><p>If something does not match the agreed scope, contact us so we can review it.</p></li>
+          </ul>
         </div>
       </div>
     </section>
 
     <!-- STATS -->
-    <section>
-      <div class="container">
-        <div class="stats-grid">
-          <div class="stat" data-aos="zoom-in" data-aos-delay="0">
-            <div class="num">5.0★</div>
-            <div class="label">Google rating</div>
-          </div>
-          <div class="stat" data-aos="zoom-in" data-aos-delay="100">
-            <div class="num">9/9</div>
-            <div class="label">5-star reviews</div>
-          </div>
-          <div class="stat" data-aos="zoom-in" data-aos-delay="200">
-            <div class="num">4</div>
-            <div class="label">Priority Utah communities</div>
-          </div>
-          <div class="stat" data-aos="zoom-in" data-aos-delay="300">
-            <div class="num">6</div>
-            <div class="label">Days a week open</div>
-          </div>
-        </div>
+    <section class="stats">
+      <div class="stats-in">
+        <dl class="container stats-grid">
+          <div><dt>Google rating</dt><dd>5.0</dd></div>
+          <div><dt>5-star reviews</dt><dd>9/9</dd></div>
+          <div><dt>Utah cities listed</dt><dd>14</dd></div>
+          <div><dt>Days a week open</dt><dd>6</dd></div>
+        </dl>
       </div>
     </section>
 
     <!-- TESTIMONIALS -->
-    <section id="reviews" style="background:var(--color-canvas-soft);">
+    <section class="reviews" id="reviews">
       <div class="container">
-        <div class="section-head" data-aos="fade-up">
-          <span class="eyebrow">Real reviews, real customers</span>
-          <h2 style="margin-top:var(--space-md);">What Utah says about PRMB Cleaning</h2>
-          <p>Every quote below is a real, verified 5-star review from Google — not marketing copy.</p>
+        <div class="section-head">
+          <h2>What Utah says about PRMB Cleaning</h2>
+          <p>Every quote below is a real, verified 5-star review from Google, not marketing copy.</p>
         </div>
-        <div class="testimonials-grid">
-          <div class="testimonial-card" data-aos="fade-up" data-aos-delay="0">
-            <div class="stars">★★★★★</div>
-            <p class="quote">"It was a pleasure meeting Phillippe and Rafaela, a lovely couple. My house is spotless, from floors to windows, every detail carefully thought out. Communication was excellent and I highly recommend them!"</p>
-            <div class="testimonial-author">
-              <div class="avatar">SW</div>
-              <div><div class="name">Stacy White</div><div class="meta">11 Google reviews</div></div>
-            </div>
-          </div>
-          <div class="testimonial-card" data-aos="fade-up" data-aos-delay="50">
-            <div class="stars">★★★★★</div>
-            <p class="quote">"I was thrilled with how quick and efficient the work was. Our home was in pretty rough shape from tenants, but PRMB cleaned it and left everything spotless. They sent me photos during the cleaning process."</p>
-            <div class="testimonial-author">
-              <div class="avatar">AW</div>
-              <div><div class="name">Ann Washburn</div><div class="meta">10 Google reviews · 15 photos</div></div>
-            </div>
-          </div>
-          <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
-            <div class="stars">★★★★★</div>
-            <p class="quote">"Fantastic!! I will definitely be hiring their services a few times a year. They exceeded every expectation. They left everything, especially the kitchen and bathrooms, looking better than I ever could."</p>
-            <div class="testimonial-author">
-              <div class="avatar">SL</div>
-              <div><div class="name">Sierra Lozier</div><div class="meta">5 Google reviews</div></div>
-            </div>
-          </div>
-          <div class="testimonial-card" data-aos="fade-up" data-aos-delay="150">
-            <div class="stars">★★★★★</div>
-            <p class="quote">"Philipe is very attentive and cleans really well! We hire his services for any cleaning we need. He managed to clean things I had no idea how to clean myself, like inside my washing machine and mold in the grout."</p>
-            <div class="testimonial-author">
-              <div class="avatar">MO</div>
-              <div><div class="name">McKenzie Omanson</div><div class="meta">11 Google reviews · most recent</div></div>
-            </div>
-          </div>
-          <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
-            <div class="stars">★★★★★</div>
-            <p class="quote">"I recommend this team without a doubt!!! They did a fabulous job for us!!! The nicest people in the world, with an incredible work ethic!!!"</p>
-            <div class="testimonial-author">
-              <div class="avatar">DG</div>
-              <div><div class="name">Deborah Granieri</div><div class="meta">9 Google reviews</div></div>
-            </div>
-          </div>
-          <div class="testimonial-card" data-aos="fade-up" data-aos-delay="250">
-            <div class="stars">★★★★★</div>
-            <p class="quote">"Their cleaning is unmatched! They really focus on the details and do an excellent job! They're also very flexible with your availability."</p>
-            <div class="testimonial-author">
-              <div class="avatar">MF</div>
-              <div><div class="name">Micaela Fernandez</div><div class="meta">6 Google reviews</div></div>
-            </div>
-          </div>
-        </div>
-        <p class="google-badge"><svg class="icon icon-star" aria-hidden="true"><use href="#icon-star"/></svg> 5.0 average from 9 reviews on Google — read them all on our Google Business Profile</p>
+        <blockquote class="say-big" id="sayBig"><p>“It was a pleasure meeting Phillippe and Rafaela, a lovely couple. My house is spotless, from floors to windows, every detail carefully thought out. Communication was excellent and I highly recommend them!”</p><cite class="by">Stacy White <span>11 Google reviews</span></cite></blockquote>
+        <ul class="say-list slides" data-slides="auto" tabindex="0" aria-label="More Google reviews">
+          <li><blockquote><p>“I was thrilled with how quick and efficient the work was. Our home was in pretty rough shape from tenants, but PRMB cleaned it and left everything spotless. They sent me photos during the cleaning process.”</p><cite class="by">Ann Washburn <span>10 Google reviews</span></cite></blockquote></li>
+          <li><blockquote><p>“Philipe is very attentive and cleans really well! We hire his services for any cleaning we need. He managed to clean things I had no idea how to clean myself, like inside my washing machine and mold in the grout.”</p><cite class="by">McKenzie Omanson <span>11 Google reviews</span></cite></blockquote></li>
+          <li><blockquote><p>“Fantastic!! I will definitely be hiring their services a few times a year. They exceeded every expectation. They left everything, especially the kitchen and bathrooms, looking better than I ever could.”</p><cite class="by">Sierra Lozier <span>5 Google reviews</span></cite></blockquote></li>
+          <li><blockquote><p>“I recommend this team without a doubt!!! They did a fabulous job for us!!! The nicest people in the world, with an incredible work ethic!!!”</p><cite class="by">Deborah Granieri <span>9 Google reviews</span></cite></blockquote></li>
+          <li><blockquote><p>“Their cleaning is unmatched! They really focus on the details and do an excellent job! They're also very flexible with your availability.”</p><cite class="by">Micaela Fernandez <span>6 Google reviews</span></cite></blockquote></li>
+        </ul>
+        <p class="g-note">5.0 average from 9 reviews on Google. Read them all on our Google Business Profile.</p>
       </div>
     </section>
 
     <!-- SERVICE AREA -->
-    <section class="area-band">
+    <section class="areas" id="areas">
       <div class="container">
-        <div class="section-head" data-aos="fade-up">
-          <span class="eyebrow">Where we clean</span>
-          <h2 style="margin-top:var(--space-md);">Serving communities across Utah</h2>
+        <div class="section-head">
+          <h2>Serving communities across Utah</h2>
           <p>Along the Wasatch Front from Bountiful to American Fork, plus Park City. Request a quote to confirm availability for your address.</p>
         </div>
-        <div class="area-chips" data-aos="fade-up" data-aos-delay="100">
-          <a class="area-chip" href="/locations/salt-lake-city-ut" style="color:inherit;text-decoration:none;">Salt Lake City</a>
-          <a class="area-chip" href="/locations/sandy-ut" style="color:inherit;text-decoration:none;">Sandy</a>
-          <a class="area-chip" href="/locations/draper-ut" style="color:inherit;text-decoration:none;">Draper</a>
-          <a class="area-chip" href="/locations/south-jordan-ut" style="color:inherit;text-decoration:none;">South Jordan</a>
-          <a class="area-chip" href="/locations/west-jordan-ut" style="color:inherit;text-decoration:none;">West Jordan</a>
-          <a class="area-chip" href="/locations/murray-ut" style="color:inherit;text-decoration:none;">Murray</a>
-          <a class="area-chip" href="/locations/taylorsville-ut" style="color:inherit;text-decoration:none;">Taylorsville</a>
-          <a class="area-chip" href="/locations/cottonwood-heights-ut" style="color:inherit;text-decoration:none;">Cottonwood Heights</a>
-          <a class="area-chip" href="/locations/holladay-ut" style="color:inherit;text-decoration:none;">Holladay</a>
-          <a class="area-chip" href="/locations/herriman-ut" style="color:inherit;text-decoration:none;">Herriman</a>
-          <a class="area-chip" href="/locations/lehi-ut" style="color:inherit;text-decoration:none;">Lehi</a>
-          <a class="area-chip" href="/locations/american-fork-ut" style="color:inherit;text-decoration:none;">American Fork</a>
-          <a class="area-chip" href="/locations/bountiful-ut" style="color:inherit;text-decoration:none;">Bountiful</a>
-          <a class="area-chip" href="/locations/park-city-ut" style="color:inherit;text-decoration:none;">Park City</a>
-          <a class="area-chip" href="/locations/" style="color:inherit;">All cities</a>
-        </div>
+        <ul class="city-sky">
+          <li><a href="/locations/salt-lake-city-ut">Salt Lake City</a></li>
+          <li><a href="/locations/sandy-ut">Sandy</a></li>
+          <li><a href="/locations/draper-ut">Draper</a></li>
+          <li><a href="/locations/south-jordan-ut">South Jordan</a></li>
+          <li><a href="/locations/west-jordan-ut">West Jordan</a></li>
+          <li><a href="/locations/murray-ut">Murray</a></li>
+          <li><a href="/locations/taylorsville-ut">Taylorsville</a></li>
+          <li><a href="/locations/cottonwood-heights-ut">Cottonwood Heights</a></li>
+          <li><a href="/locations/holladay-ut">Holladay</a></li>
+          <li><a href="/locations/herriman-ut">Herriman</a></li>
+          <li><a href="/locations/lehi-ut">Lehi</a></li>
+          <li><a href="/locations/american-fork-ut">American Fork</a></li>
+          <li><a href="/locations/bountiful-ut">Bountiful</a></li>
+          <li><a href="/locations/park-city-ut">Park City</a></li>
+          <li class="all"><a href="/locations/">All cities</a></li>
+        </ul>
       </div>
+      <div class="valley"><img src="/assets/img/valley-1536.webp" srcset="/assets/img/valley-640.webp 640w, /assets/img/valley-960.webp 960w, /assets/img/valley-1536.webp 1536w" sizes="100vw" width="1536" height="1024" loading="lazy" decoding="async" alt="A Utah valley neighborhood below snow-covered mountains on a clear winter day"></div>
     </section>
 
     <!-- FAQ -->
     <section id="faq">
-      <div class="container">
-        <div class="section-head" data-aos="fade-up">
-          <span class="eyebrow">Questions</span>
-          <h2 style="margin-top:var(--space-md);">Frequently asked questions</h2>
-        </div>
-        <div class="faq-list" id="faqList">
-          <div class="faq-item">
-            <button class="faq-q" id="faq-btn-0" aria-expanded="false" aria-controls="faq-ans-0">Do you bring your own cleaning supplies?<span class="faq-icon">+</span></button>
-            <div class="faq-a" id="faq-ans-0" role="region" aria-labelledby="faq-btn-0"><p>Yes. We bring the cleaning products and equipment needed for the agreed scope. If you prefer a specific product, tell us while requesting your quote.</p></div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-q" id="faq-btn-1" aria-expanded="false" aria-controls="faq-ans-1">How is the cleaning scope confirmed?<span class="faq-icon">+</span></button>
-            <div class="faq-a" id="faq-ans-1" role="region" aria-labelledby="faq-btn-1"><p>We discuss the property, current condition, priority areas, access and timing before scheduling. Your quote confirms the agreed scope.</p></div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-q" id="faq-btn-2" aria-expanded="false" aria-controls="faq-ans-2">Do you serve my city?<span class="faq-icon">+</span></button>
-            <div class="faq-a" id="faq-ans-2" role="region" aria-labelledby="faq-btn-2"><p>We serve the Wasatch Front from Bountiful to American Fork, including Salt Lake City, Sandy, Draper, the Jordan cities and Lehi, plus Park City. See <a href="/locations/">all cities</a> and contact us with your address so we can confirm availability.</p></div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-q" id="faq-btn-3" aria-expanded="false" aria-controls="faq-ans-3">How do I get a quote?<span class="faq-icon">+</span></button>
-            <div class="faq-a" id="faq-ans-3" role="region" aria-labelledby="faq-btn-3"><p>Use the form below or call or text (385) 314-9098. Share the type and size of the property, the cleaning needed, your location and preferred timing for a more accurate quote.</p></div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-q" id="faq-btn-4" aria-expanded="false" aria-controls="faq-ans-4">Do you offer recurring cleaning?<span class="faq-icon">+</span></button>
-            <div class="faq-a" id="faq-ans-4" role="region" aria-labelledby="faq-btn-4"><p>Yes. Recurring cleaning is available for homes and businesses. Frequency and scope are confirmed in your quote.</p></div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-q" id="faq-btn-5" aria-expanded="false" aria-controls="faq-ans-5">What affects the price of a cleaning?<span class="faq-icon">+</span></button>
-            <div class="faq-a" id="faq-ans-5" role="region" aria-labelledby="faq-btn-5"><p>Pricing depends on the property size, current condition, requested scope, add-ons and timing. Standard house cleaning starts at $150, move-in/move-out cleaning at $200 and deep cleaning at $250; the final price is confirmed in your quote before scheduling. See <a href="/pricing">how pricing works</a>.</p></div>
-          </div>
+      <div class="container faq-in">
+        <div class="section-head"><h2>Frequently asked questions</h2></div>
+        <div class="faq">
+          <details open><summary>Do you bring your own cleaning supplies?</summary><p>Yes. We bring the cleaning products and equipment needed for the agreed scope. If you prefer a specific product, tell us while requesting your quote.</p></details>
+          <details><summary>How is the cleaning scope confirmed?</summary><p>We discuss the property, current condition, priority areas, access and timing before scheduling. Your quote confirms the agreed scope.</p></details>
+          <details><summary>Do you serve my city?</summary><p>We serve the Wasatch Front from Bountiful to American Fork, including Salt Lake City, Sandy, Draper, the Jordan cities and Lehi, plus Park City. See <a href="/locations/">all cities</a> and contact us with your address so we can confirm availability.</p></details>
+          <details><summary>How do I get a quote?</summary><p>Use the form below or call or text (385) 314-9098. Share the type and size of the property, the cleaning needed, your location and preferred timing for a more accurate quote.</p></details>
+          <details><summary>Do you offer recurring cleaning?</summary><p>Yes. Recurring cleaning is available for homes and businesses. Frequency and scope are confirmed in your quote.</p></details>
+          <details><summary>What affects the price of a cleaning?</summary><p>Pricing depends on the property size, current condition, requested scope, add-ons and timing. Standard house cleaning starts at $150, move-in/move-out cleaning at $200 and deep cleaning at $250; the final price is confirmed in your quote before scheduling. See <a href="/pricing">how pricing works</a>.</p></details>
         </div>
       </div>
     </section>
 
     <!-- CONTACT -->
-    <section id="contact" style="background:var(--color-canvas-soft);">
+    <section class="mist" id="contact">
       <div class="container contact-grid">
-        <div class="contact-info" data-aos="fade-right">
-          <span class="eyebrow">Get in touch</span>
-          <h2 style="margin-top:var(--space-md);">Request Your Quote</h2>
-          <p class="lead">Tell us about your space, location, current condition and preferred timing to request a free, no-obligation quote.</p>
-          <div class="contact-rows">
-            <div class="contact-row">
-              <div class="icon-badge"><svg class="icon icon-lg" aria-hidden="true"><use href="#icon-phone"/></svg></div>
-              <div><a href="tel:+13853149098">(385) 314-9098</a><div class="sub">Call to discuss availability</div></div>
-            </div>
-            <div class="contact-row">
-              <div class="icon-badge"><svg class="icon icon-lg" aria-hidden="true"><use href="#icon-mail"/></svg></div>
-              <div><!--email_off--><a href="mailto:prmbcleaning@gmail.com">prmbcleaning@gmail.com</a><!--/email_off--><div class="sub">Email your quote details</div></div>
-            </div>
-            <div class="contact-row">
-              <div class="icon-badge"><svg class="icon icon-lg" aria-hidden="true"><use href="#icon-clock"/></svg></div>
-              <div><strong>Monday–Saturday</strong><div class="sub">Mon–Fri 7:00 AM–9:00 PM · Sat 7:00 AM–2:00 PM</div></div>
-            </div>
-            <div class="contact-row">
-              <div class="icon-badge"><svg class="icon icon-lg" aria-hidden="true"><use href="#icon-map-pin"/></svg></div>
-              <div><strong>Utah service-area business</strong><div class="sub">Bountiful to American Fork &amp; Park City</div></div>
-            </div>
+        <div>
+          <div class="section-head">
+            <h2>Request Your Quote</h2>
+            <p>Tell us about your space, location, current condition and preferred timing to request a free, no-obligation quote.</p>
           </div>
+          <dl class="contact-rows">
+            <div><dt>Call to discuss availability</dt><dd><a href="tel:+13853149098">(385) 314-9098</a></dd></div>
+            <div><dt>Email your quote details</dt><dd><!--email_off--><a href="mailto:prmbcleaning@gmail.com">prmbcleaning@gmail.com</a><!--/email_off--></dd></div>
+            <div><dt>Hours</dt><dd>Monday–Saturday<small>Mon–Fri 7:00 AM–9:00 PM<br>Sat 7:00 AM–2:00 PM</small></dd></div>
+            <div><dt>Utah service-area business</dt><dd>Bountiful to American Fork &amp; Park City</dd></div>
+          </dl>
         </div>
-
-        <div data-aos="fade-left">
-          <!-- form-success fica fora do <form> de propósito: esconder o form (display:none) no sucesso não pode esconder a confirmação junto -->
-          <div class="form-success" id="formSuccess" role="status"><svg class="icon" aria-hidden="true"><use href="#icon-check-circle"/></svg> Thanks! Your quote request was sent.</div>
+        <div>
+          <!-- form-success fica fora do <form> de propósito: esconder o form no sucesso não pode esconder a confirmação junto -->
+          <div class="form-success" id="formSuccess" role="status" tabindex="-1">Thanks! Your quote request was sent.</div>
           <form class="form-card" id="quoteForm" action="https://api.web3forms.com/submit" method="POST" data-clarity-mask="true" novalidate>
             <input type="hidden" name="access_key" value="fc2ac110-a813-4118-bce3-128a1ae4805e">
             <input type="hidden" name="subject" value="New quote request from PRMB Cleaning website">
             <input type="hidden" name="from_name" value="PRMB Cleaning Website">
             <!-- Honeypot anti-spam: campo invisível pra humanos e leitores de tela, bots preenchem e o Web3Forms descarta o envio -->
             <input type="checkbox" name="botcheck" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
-
             <div class="form-group" id="group-name">
               <label for="fullName">Full Name</label>
-              <input type="text" id="fullName" name="name" placeholder="Your full name" required aria-describedby="err-name">
+              <input type="text" id="fullName" name="name" placeholder="Your full name" autocomplete="name" required aria-describedby="err-name">
               <span class="form-error" id="err-name">Please enter your name.</span>
             </div>
-            <div class="form-group" id="group-email">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" placeholder="your@email.com" required aria-describedby="err-email">
-              <span class="form-error" id="err-email">Please enter a valid email.</span>
-            </div>
-            <div class="form-group" id="group-phone">
-              <label for="phone">Phone</label>
-              <input type="tel" id="phone" name="phone" placeholder="Your phone number" required aria-describedby="err-phone">
-              <span class="form-error" id="err-phone">Please enter your phone number.</span>
+            <div class="form-row">
+              <div class="form-group" id="group-email">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" required aria-describedby="err-email">
+                <span class="form-error" id="err-email">Please enter a valid email.</span>
+              </div>
+              <div class="form-group" id="group-phone">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="Your phone number" autocomplete="tel" required aria-describedby="err-phone">
+                <span class="form-error" id="err-phone">Please enter your phone number.</span>
+              </div>
             </div>
             <div class="form-group">
               <label for="service">Service Needed</label>
@@ -802,6 +341,8 @@
                 <option>Commercial Cleaning</option>
                 <option>Deep Cleaning</option>
                 <option>Move In/Out Cleaning</option>
+                <option>Apartment Turnover Cleaning</option>
+                <option>Airbnb &amp; Vacation Rental Cleaning</option>
                 <option>Post-Construction Cleaning</option>
                 <option>Recurring Cleaning</option>
                 <option>Not Sure / Custom Scope</option>
@@ -809,42 +350,38 @@
             </div>
             <div class="form-group">
               <label for="message">Message</label>
-              <textarea id="message" name="message" placeholder="Tell us about your cleaning needs..."></textarea>
+              <textarea id="message" name="message" placeholder="Tell us about your cleaning needs"></textarea>
             </div>
-
-            <button type="submit" class="btn btn-primary btn-block" id="submitBtn">Send Request</button>
-            <p class="form-note">By submitting, you agree to be contacted about your quote. See our <a href="/privacy-policy" style="color:var(--color-positive-deep);">Privacy Policy</a>.</p>
+            <button type="submit" class="btn btn-primary" id="submitBtn">Send Request</button>
+            <p class="form-fail" id="formFail" role="alert">Something went wrong sending your request. Please call us at <a href="tel:+13853149098">(385) 314-9098</a> or email prmbcleaning@gmail.com.</p>
+            <p class="form-note">By submitting, you agree to be contacted about your quote. See our <a href="/privacy-policy">Privacy Policy</a>.</p>
           </form>
         </div>
       </div>
     </section>
 
     <!-- FINAL CTA -->
-    <section class="final-cta">
+    <section class="cta">
       <div class="container">
-        <h2 data-aos="fade-up">Ready for a spotless space?</h2>
-        <p data-aos="fade-up" data-aos-delay="50">Request availability for your home or business in our listed Utah service areas.</p>
-        <div class="hero-actions" data-aos="fade-up" data-aos-delay="100">
+        <h2>Ready for a spotless space?</h2>
+        <p>Request availability for your home or business in our listed Utah service areas.</p>
+        <div class="hero-actions">
           <a href="#contact" class="btn btn-primary">Request a Quote</a>
-          <a href="tel:+13853149098" class="btn btn-outline" style="border-color:#fff; color:#fff;"><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg> Call (385) 314-9098</a>
+          <a href="tel:+13853149098" class="btn btn-line">Call (385) 314-9098</a>
         </div>
       </div>
     </section>
-
   </main>
 
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="#top" class="brand">
-            <img src="assets/logo.png" alt="PRMB Cleaning logo" width="32" height="32" onerror="this.style.display='none'">
-            PRMB Cleaning
-          </a>
+        <div>
+          <a href="#top" class="brand"><img src="/assets/brand/prmb-horizontal-reversed.svg" alt="PRMB Cleaning" width="275" height="42" loading="lazy"></a>
           <p>Residential and commercial cleaning in listed Utah communities. The public Google profile displays a 5.0★ rating.</p>
         </div>
         <div>
-          <h3>Services</h3>
+          <h2>Services</h2>
           <ul>
             <li><a href="/services/house-cleaning">Residential</a></li>
             <li><a href="/services/commercial-cleaning">Commercial</a></li>
@@ -853,7 +390,7 @@
           </ul>
         </div>
         <div>
-          <h3>Company</h3>
+          <h2>Company</h2>
           <ul>
             <li><a href="#about">About Us</a></li>
             <li><a href="#reviews">Reviews</a></li>
@@ -865,144 +402,24 @@
           </ul>
         </div>
         <div>
-          <h3>Service Area</h3>
+          <h2>Service Area</h2>
           <ul>
             <li>Bountiful to American Fork</li>
-            <li>Salt Lake City · Sandy · Park City</li>
+            <li>Salt Lake City, Sandy, Park City</li>
             <li>Availability confirmed by address</li>
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">
-        © 2026 PRMB Cleaning. All rights reserved. | prmbcleaning.com
-      </div>
+      <div class="footer-bottom"><span>© 2026 PRMB Cleaning. All rights reserved.</span><span>Photos are illustrative.</span></div>
     </div>
   </footer>
 
-  <a href="#contact" class="phone-fab" id="phoneFab" aria-label="Request a quote"><svg class="icon icon-lg" id="phoneFabIcon" aria-hidden="true"><use href="#icon-mail"/></svg></a>
+  <a href="#contact" class="phone-fab" id="phoneFab" aria-label="Request a quote"><svg aria-hidden="true"><use href="#i-quote"/></svg></a>
 
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script>
-    if (typeof AOS !== 'undefined') {
-      AOS.init({ duration: 700, once: true, offset: 60 });
-    }
-
-    // Hero video: only autoplay if the visitor hasn't asked for reduced motion (poster image shows otherwise)
-    const heroVideo = document.getElementById('heroVideo');
-    if (heroVideo && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      heroVideo.play().catch(() => {});
-    }
-
-    // Floating action button: on touch devices it opens a text message (no surprise phone calls);
-    // on desktop/no-SMS devices it jumps straight to the quote form instead.
-    const phoneFab = document.getElementById('phoneFab');
-    const phoneFabIcon = document.getElementById('phoneFabIcon');
-    const contactSection = document.getElementById('contact');
-    const isTouchDevice = window.matchMedia('(pointer: coarse)').matches;
-    if (isTouchDevice) {
-      phoneFab.setAttribute('href', 'sms:+13853149098');
-      phoneFab.setAttribute('aria-label', 'Text PRMB Cleaning');
-      phoneFabIcon.querySelector('use').setAttribute('href', '#icon-message-circle');
-    }
-
-    // Hide the floating button while the contact form is in view so it never covers the inputs
-    if ('IntersectionObserver' in window) {
-      const fabObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => phoneFab.classList.toggle('is-hidden', entry.isIntersecting));
-      }, { threshold: 0.15 });
-      fabObserver.observe(contactSection);
-    }
-
-    // Mobile nav toggle
-    const navToggle = document.getElementById('navToggle');
-    const siteNav = document.getElementById('siteNav');
-    navToggle.addEventListener('click', () => {
-      const isOpen = siteNav.classList.toggle('open');
-      navToggle.setAttribute('aria-expanded', isOpen);
-    });
-    document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => {
-      siteNav.classList.remove('open');
-      navToggle.setAttribute('aria-expanded', 'false');
-    }));
-
-    // FAQ content stays in HTML so search engines and visitors can read it without JavaScript.
-    document.querySelectorAll('.faq-q').forEach((button) => {
-      button.addEventListener('click', () => toggleFaq(button));
-    });
-    function toggleFaq(btn) {
-      const ans = document.getElementById(btn.getAttribute('aria-controls'));
-      const icon = btn.querySelector('.faq-icon');
-      const isOpen = btn.getAttribute('aria-expanded') === 'true';
-      document.querySelectorAll('.faq-q').forEach(b => b.setAttribute('aria-expanded', 'false'));
-      document.querySelectorAll('.faq-a').forEach(a => a.style.maxHeight = '0px');
-      document.querySelectorAll('.faq-icon').forEach(ic => { ic.textContent = '+'; ic.style.transform = 'rotate(0)'; });
-      if (!isOpen) {
-        btn.setAttribute('aria-expanded', 'true');
-        ans.style.maxHeight = ans.scrollHeight + 'px';
-        icon.textContent = '−';
-        icon.style.transform = 'rotate(180deg)';
-      }
-    }
-
-    // Contact form: validation + submit state (Web3Forms)
-    const form = document.getElementById('quoteForm');
-    const submitBtn = document.getElementById('submitBtn');
-    const formSuccess = document.getElementById('formSuccess');
-
-    function setInvalid(groupId, errId, invalid) {
-      document.getElementById(groupId).classList.toggle('invalid', invalid);
-    }
-
-    form.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const name = document.getElementById('fullName');
-      const email = document.getElementById('email');
-      const phone = document.getElementById('phone');
-
-      let valid = true;
-      const nameValid = name.value.trim().length > 1;
-      setInvalid('group-name', 'err-name', !nameValid);
-      if (!nameValid) valid = false;
-
-      const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim());
-      setInvalid('group-email', 'err-email', !emailValid);
-      if (!emailValid) valid = false;
-
-      const phoneValid = phone.value.trim().replace(/\D/g, '').length >= 7;
-      setInvalid('group-phone', 'err-phone', !phoneValid);
-      if (!phoneValid) valid = false;
-
-      if (!valid) return;
-
-      submitBtn.disabled = true;
-      submitBtn.setAttribute('aria-busy', 'true');
-      submitBtn.textContent = 'Sending...';
-
-      try {
-        const res = await fetch(form.action, {
-          method: 'POST',
-          body: new FormData(form),
-          headers: { 'Accept': 'application/json' }
-        });
-        const data = await res.json();
-        if (res.ok && data.success) {
-          if (typeof window.prmbTrackLead === 'function') {
-            window.prmbTrackLead('web_form', document.getElementById('service').value);
-          }
-          form.reset();
-          form.style.display = 'none';
-          formSuccess.style.display = 'block';
-        } else {
-          throw new Error(data.message || 'Web3Forms error');
-        }
-      } catch (err) {
-        submitBtn.disabled = false;
-        submitBtn.removeAttribute('aria-busy');
-        submitBtn.textContent = 'Send Request';
-        alert('Something went wrong sending your request. Please call us at (385) 314-9098 or email prmbcleaning@gmail.com.');
-      }
-    });
-
-  </script>
+  <script defer src="/assets/js/fog.js"></script>
+  <script defer src="/assets/js/slides.js"></script>
+  <script defer src="/assets/js/gsap.min.js"></script>
+  <script defer src="/assets/js/ScrollTrigger.min.js"></script>
+  <script defer src="/assets/js/home.js"></script>
 </body>
 </html>
