@@ -98,7 +98,7 @@ The owner explicitly decided to preserve every legacy post, including the two re
 
 **Copy:** Routine cleaning helps maintain a space on a recurring schedule. Deep cleaning gives extra attention to buildup, baseboards, fixtures, kitchen and bathroom details, and other areas agreed in the estimate. Not sure which service fits your home? Tell PRMB Cleaning about the space and the result you need, and we will help define the scope.
 
-**Link:** `https://prmbcleaning.com/services/deep-cleaning`
+**Link:** `https://prmbcleaning.com/services/deep-cleaning-utah`
 
 **Status:** published and publicly visible September 27.
 
@@ -108,7 +108,7 @@ The owner explicitly decided to preserve every legacy post, including the two re
 
 **Copy:** Move cleaning is easier to scope when belongings and repair work are out of the way. Before requesting an estimate, note the property size, current condition, deadline, and whether cabinet or appliance interiors need attention. PRMB Cleaning provides move-in and move-out cleaning in Salt Lake City, Provo, Ogden, Park City, and nearby communities.
 
-**Link:** `https://prmbcleaning.com/services/move-in-move-out-cleaning`
+**Link:** `https://prmbcleaning.com/services/move-in-move-out-cleaning-utah`
 
 ### Post 4 — Preparing for an estimate
 

@@ -6,3 +6,12 @@
 /restaurant-cleaning-utah/  /services/commercial-cleaning  301
 /restaurant-cleaning-utah/* /services/commercial-cleaning  301
 /wrangler.toml         /                       301
+/services/house-cleaning  /services/house-cleaning-utah  301
+/services/house-cleaning/  /services/house-cleaning-utah  301
+/services/house-cleaning.html  /services/house-cleaning-utah  301
+/services/deep-cleaning  /services/deep-cleaning-utah  301
+/services/deep-cleaning/  /services/deep-cleaning-utah  301
+/services/deep-cleaning.html  /services/deep-cleaning-utah  301
+/services/move-in-move-out-cleaning  /services/move-in-move-out-cleaning-utah  301
+/services/move-in-move-out-cleaning/  /services/move-in-move-out-cleaning-utah  301
+/services/move-in-move-out-cleaning.html  /services/move-in-move-out-cleaning-utah  301

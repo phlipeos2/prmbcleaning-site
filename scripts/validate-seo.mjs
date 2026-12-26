@@ -8,10 +8,10 @@ const warnings = [];
 const routeMap = new Map([
   ['/', 'index.html'],
   ['/services/', 'services/index.html'],
-  ['/services/house-cleaning', 'services/house-cleaning.html'],
+  ['/services/house-cleaning-utah', 'services/house-cleaning-utah.html'],
   ['/services/commercial-cleaning', 'services/commercial-cleaning.html'],
-  ['/services/deep-cleaning', 'services/deep-cleaning.html'],
-  ['/services/move-in-move-out-cleaning', 'services/move-in-move-out-cleaning.html'],
+  ['/services/deep-cleaning-utah', 'services/deep-cleaning-utah.html'],
+  ['/services/move-in-move-out-cleaning-utah', 'services/move-in-move-out-cleaning-utah.html'],
   ['/services/post-construction-cleaning', 'services/post-construction-cleaning.html'],
   ['/services/airbnb-vacation-rental-cleaning', 'services/airbnb-vacation-rental-cleaning.html'],
   ['/services/apartment-turnover-cleaning', 'services/apartment-turnover-cleaning.html'],

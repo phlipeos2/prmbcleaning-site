@@ -12,10 +12,10 @@ const chromeProfile = resolve(tempDir, `chrome-profile-${process.pid}`);
 const routes = [
   ['home', '/'],
   ['services', '/services/'],
-  ['house-cleaning', '/services/house-cleaning'],
+  ['house-cleaning', '/services/house-cleaning-utah'],
   ['commercial-cleaning', '/services/commercial-cleaning'],
-  ['deep-cleaning', '/services/deep-cleaning'],
-  ['move-cleaning', '/services/move-in-move-out-cleaning'],
+  ['deep-cleaning', '/services/deep-cleaning-utah'],
+  ['move-cleaning', '/services/move-in-move-out-cleaning-utah'],
   ['post-construction', '/services/post-construction-cleaning'],
   ['service-areas', '/service-areas']
 ];

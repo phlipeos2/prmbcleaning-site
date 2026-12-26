@@ -5,10 +5,10 @@ import { expect, test } from '@playwright/test';
 const routes = [
   '/',
   '/services/',
-  '/services/house-cleaning',
+  '/services/house-cleaning-utah',
   '/services/commercial-cleaning',
-  '/services/deep-cleaning',
-  '/services/move-in-move-out-cleaning',
+  '/services/deep-cleaning-utah',
+  '/services/move-in-move-out-cleaning-utah',
   '/services/post-construction-cleaning',
   '/services/airbnb-vacation-rental-cleaning',
   '/services/apartment-turnover-cleaning',
