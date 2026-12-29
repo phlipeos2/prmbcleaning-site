@@ -164,7 +164,7 @@ if (!page404.includes('/assets/site-events.js')) errors.push('404.html: Google A
 if (!page404.includes('/assets/clarity.js')) errors.push('404.html: Microsoft Clarity loader is missing');
 
 const analytics = read('assets/site-events.js');
-for (const token of ['G-QRXZ5P920F', 'generate_lead', 'click_to_call', 'click_to_text', 'click_to_email']) {
+for (const token of ['G-QRXZ5P920F', 'generate_lead', 'click_to_call', 'click_to_text', 'click_to_email', '436683906153713', "'autoConfig', false"]) {
   if (!analytics.includes(token)) errors.push(`assets/site-events.js missing ${token}`);
 }
 

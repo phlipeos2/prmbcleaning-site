@@ -101,3 +101,45 @@ test('contact analytics excludes SMS message content from link_url', () => {
   expect(event).toBeDefined();
   expect(event[2].link_url).toBe('sms:+13853149098');
 });
+
+const runSiteEvents = (hostname) => {
+  const callbacks = {};
+  const appended = [];
+  const sandbox = {
+    window: { location: { hostname } },
+    document: {
+      createElement() { return {}; },
+      head: { appendChild(node) { appended.push(node.src); } },
+      addEventListener(name, callback) { callbacks[name] = callback; }
+    }
+  };
+  const source = readFileSync(new URL('../assets/site-events.js', import.meta.url), 'utf8');
+  runInNewContext(source, sandbox, { timeout: 1000 });
+  callbacks.DOMContentLoaded();
+  return { window: sandbox.window, callbacks, appended };
+};
+
+test('Meta Pixel stays off outside the live domain', () => {
+  for (const host of ['localhost', '127.0.0.1', 'preview.prmbcleaning-site.pages.dev']) {
+    const { window, appended } = runSiteEvents(host);
+    expect(window.fbq).toBeUndefined();
+    expect(appended.some((src) => src.includes('facebook'))).toBe(false);
+    expect(() => window.prmbTrackLead('web_form', 'House Cleaning')).not.toThrow();
+  }
+});
+
+test('Meta Pixel sends page view, lead and contact without customer data', () => {
+  const { window, callbacks, appended } = runSiteEvents('prmbcleaning.com');
+  expect(appended).toContain('https://connect.facebook.net/en_US/fbevents.js');
+  window.prmbTrackLead('web_form', 'House Cleaning');
+  const href = 'sms:+13853149098?&body=PRIVATE_MESSAGE_MARKER';
+  callbacks.click({ target: { closest() { return { getAttribute() { return href; } }; } } });
+  const calls = window.fbq.queue.map((entry) => JSON.parse(JSON.stringify([...entry])));
+  expect(calls).toEqual([
+    ['set', 'autoConfig', false, '436683906153713'],
+    ['init', '436683906153713'],
+    ['track', 'PageView'],
+    ['track', 'Lead', { content_name: 'web_form', content_category: 'House Cleaning' }],
+    ['track', 'Contact', { content_name: 'text' }]
+  ]);
+});
